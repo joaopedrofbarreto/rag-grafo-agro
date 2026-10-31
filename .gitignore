@@ -1,0 +1,13 @@
+# Ambiente virtual do Python
+.venv/
+__pycache__/
+
+# Senhas e chaves: nunca vão para o GitHub
+.env
+
+# Dados do Neo4j rodando no Docker
+neo4j/
+
+# Dados brutos baixados: grandes e reproduzíveis pelos scripts
+data/raw/**
+!data/raw/manifesto.json
