@@ -1,0 +1,386 @@
+{
+ "data/raw/ppm/efetivo_bovino/2010.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2010/c79/2670",
+  "coletado_em": "2026-11-07T18:40:32+00:00",
+  "linhas": 5568,
+  "sha256": "a1582b908a3eef7d863093bc50425265bad791806995167d25aaa5a45e05df22",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2011.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2011/c79/2670",
+  "coletado_em": "2026-11-07T18:40:38+00:00",
+  "linhas": 5568,
+  "sha256": "2341d4100a319e69bb64f8aefc2b6eb99d3a9a3fb222f214126e8f0dc39262b4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2012.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2012/c79/2670",
+  "coletado_em": "2026-11-07T18:40:43+00:00",
+  "linhas": 5568,
+  "sha256": "cf95a9d610baacc21c1aa4bce6e5db5fe35a6133cf54d1cb4b293a247a05a2d9",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2013.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2013/c79/2670",
+  "coletado_em": "2026-11-07T18:40:48+00:00",
+  "linhas": 5568,
+  "sha256": "22ec15b8b7266a3bcba44ae4b733794935768b97ae435a77d201f9d19441c5e9",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2014.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2014/c79/2670",
+  "coletado_em": "2026-11-07T18:40:56+00:00",
+  "linhas": 5568,
+  "sha256": "3c031a6a2886561824e83e8c4d11b9da181cbca5afc2e3281b0581d6116f851a",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2015.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2015/c79/2670",
+  "coletado_em": "2026-11-07T18:41:02+00:00",
+  "linhas": 5568,
+  "sha256": "abd4a210260d2dce9d89b050b9ebf5b255225c66ab89afd400f6bcad417ff493",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2016.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2016/c79/2670",
+  "coletado_em": "2026-11-07T18:41:08+00:00",
+  "linhas": 5568,
+  "sha256": "7e02c20a984191b82b111f5b5691ad5f30485bf811581c5c245dbc2ec2060ad2",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2017.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2017/c79/2670",
+  "coletado_em": "2026-11-07T18:41:14+00:00",
+  "linhas": 5568,
+  "sha256": "20d5a64673bedb0d2af0638afe579c2e764d4fb4fcd1f7c3db1c4a03a0319b67",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2018.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2018/c79/2670",
+  "coletado_em": "2026-11-07T18:41:22+00:00",
+  "linhas": 5568,
+  "sha256": "08d1eefa405e720d6dc79e60cb595dcb3964ca7f2dfc3a809e8076c6a55f64e4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2019.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2019/c79/2670",
+  "coletado_em": "2026-11-07T18:41:27+00:00",
+  "linhas": 5568,
+  "sha256": "d552ebf485b34b185903546b29d1e7e3d44d8012df50ef3d09157f4cb8f8c036",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2020.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2020/c79/2670",
+  "coletado_em": "2026-11-07T18:41:33+00:00",
+  "linhas": 5568,
+  "sha256": "d3cf381848f6b7e6052dfebb42abb4d1120f85a2b2a4ff11aa3eb00520406f62",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2021.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2021/c79/2670",
+  "coletado_em": "2026-11-07T18:41:39+00:00",
+  "linhas": 5568,
+  "sha256": "d5b5aa8ab267d7f989ed80672e9dd54c886a3974c33537319133d629d5bdf2ba",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2022.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2022/c79/2670",
+  "coletado_em": "2026-11-07T18:41:44+00:00",
+  "linhas": 5568,
+  "sha256": "ffe30234d9084c76274650996c104411899f7db48d35e3521856f1b7e20b47b1",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2023.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2023/c79/2670",
+  "coletado_em": "2026-11-07T18:41:51+00:00",
+  "linhas": 5568,
+  "sha256": "e1178cacf54f22d1ec0a2777886723c85d2f1c30ebe9643d33351ba7a6b40c5c",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2024.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2024/c79/2670",
+  "coletado_em": "2026-11-07T18:35:09+00:00",
+  "linhas": 5568,
+  "sha256": "bc65cac09bd69fa06926191309603dbfc135fe62887ae5b8445d22a598e341a6",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/efetivo_bovino/2025.csv": {
+  "fonte": "IBGE/PPM tabela 3939",
+  "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2025/c79/2670",
+  "coletado_em": "2026-11-07T18:41:56+00:00",
+  "linhas": 5568,
+  "sha256": "26a5726236c9fa5685969ddff7caf76eceaa7dd46e99d1295a32d1c612882ae4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2010.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2010/c80/2682",
+  "coletado_em": "2026-11-07T18:39:08+00:00",
+  "linhas": 5570,
+  "sha256": "07fdd29d779f04bb6778ff2475ab1caafd906e379208110249e029382c94c9ef",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2011.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2011/c80/2682",
+  "coletado_em": "2026-11-07T18:39:12+00:00",
+  "linhas": 5570,
+  "sha256": "3252e23dc482ace73ef9ec5a50d63b7fbec4dd2846c42211479983f288fddfe0",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2012.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2012/c80/2682",
+  "coletado_em": "2026-11-07T18:39:17+00:00",
+  "linhas": 5570,
+  "sha256": "588a34d25b756c9123e0e1bb87c9f9ad610228e5c60e1dacb485ee469fc7516e",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2013.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2013/c80/2682",
+  "coletado_em": "2026-11-07T18:39:23+00:00",
+  "linhas": 5570,
+  "sha256": "052d9535e6eb21d69c2ae520b254391961a00eb97f4d6fb5b81e3cbb77a0ab27",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2014.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2014/c80/2682",
+  "coletado_em": "2026-11-07T18:39:30+00:00",
+  "linhas": 5570,
+  "sha256": "66aa842eba9c668a6e11da876b66920f2887b8a8a68ef174ec02bb3416bde262",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2015.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2015/c80/2682",
+  "coletado_em": "2026-11-07T18:39:37+00:00",
+  "linhas": 5570,
+  "sha256": "5411a948d266bc80798fb9fc77e797c28070001085625df86db7fb935915e407",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2016.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2016/c80/2682",
+  "coletado_em": "2026-11-07T18:39:42+00:00",
+  "linhas": 5570,
+  "sha256": "751a02a48b9ac9e96812d9efc953b31fd3841f4a276e98fd0652c23b334e32f3",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2017.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2017/c80/2682",
+  "coletado_em": "2026-11-07T18:39:47+00:00",
+  "linhas": 5570,
+  "sha256": "47050d085a79a05ccd2b2d0d8d95138ab44f3fe6951a71d4b5de61e4aa7b0c2a",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2018.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2018/c80/2682",
+  "coletado_em": "2026-11-07T18:39:54+00:00",
+  "linhas": 5570,
+  "sha256": "282332faa754ca36bc97785833851397bd5a83f2212dde1d306b0034c72af71c",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2019.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2019/c80/2682",
+  "coletado_em": "2026-11-07T18:39:59+00:00",
+  "linhas": 5570,
+  "sha256": "e4b9497dc91400e606c81312394a53167f3607474a8b7a3a23b7612cb75ba48d",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2020.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2020/c80/2682",
+  "coletado_em": "2026-11-07T18:40:05+00:00",
+  "linhas": 5570,
+  "sha256": "ca161b2b5acdaf05c5ad02989c011a84fe32bb21b08d25ec4b01670345b059d0",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2021.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2021/c80/2682",
+  "coletado_em": "2026-11-07T18:40:10+00:00",
+  "linhas": 5570,
+  "sha256": "441ffc60bf0c6f932d5316caf7e2370d4da6b849cd235abdecdfae84da630d4b",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2022.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2022/c80/2682",
+  "coletado_em": "2026-11-07T18:40:15+00:00",
+  "linhas": 5570,
+  "sha256": "8cadb8792acae5941a9f9f86063170407cfdc3035d1ab1769f5ce19bc83aa7da",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2023.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2023/c80/2682",
+  "coletado_em": "2026-11-07T18:40:21+00:00",
+  "linhas": 5570,
+  "sha256": "e8e7e15a2f028eecc3ad4fb925d800106eb3bb823ac0aa4467c3d4845b4ad793",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2024.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2024/c80/2682",
+  "coletado_em": "2026-11-07T18:35:03+00:00",
+  "linhas": 5570,
+  "sha256": "8bb5a678eb082546cdd62c87b7595888e769014205b8f811ad81fd376ae96fe4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/producao_leite/2025.csv": {
+  "fonte": "IBGE/PPM tabela 74",
+  "url": "https://apisidra.ibge.gov.br/values/t/74/n6/all/v/106/p/2025/c80/2682",
+  "coletado_em": "2026-11-07T18:40:26+00:00",
+  "linhas": 5570,
+  "sha256": "cbb56dfeae990471afc0d786b630f250c0dfbac9f369967d285b36742385bcaa",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2010.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2010",
+  "coletado_em": "2026-11-07T18:37:36+00:00",
+  "linhas": 5570,
+  "sha256": "1c56936a3ec6c5e18ef8fc91aea3b1c2416c2a63afc5ef5c8f952ab5e1e7ac63",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2011.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2011",
+  "coletado_em": "2026-11-07T18:37:43+00:00",
+  "linhas": 5570,
+  "sha256": "5de87852cd7015e44725f08a45b64c0033017571aecb65a124f23d9ad01661a4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2012.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2012",
+  "coletado_em": "2026-11-07T18:37:50+00:00",
+  "linhas": 5570,
+  "sha256": "9a582d15940dc251d02ca3ebfb68b1d71017a89ba07fe9c97b48c90872ba5a50",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2013.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2013",
+  "coletado_em": "2026-11-07T18:37:57+00:00",
+  "linhas": 5570,
+  "sha256": "c7de98f10fca08020f8cde124477f93e40f7df3da22ada7f5f117de04643e166",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2014.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2014",
+  "coletado_em": "2026-11-07T18:38:04+00:00",
+  "linhas": 5570,
+  "sha256": "21068d96773b93f578c6f9099162cef84b610a9f5a89373443ed07d1de56529a",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2015.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2015",
+  "coletado_em": "2026-11-07T18:38:09+00:00",
+  "linhas": 5570,
+  "sha256": "412871c3cb4c3787265e3a700f2d9f35bb04259ede6b23aa876ffb8a8baa8fae",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2016.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2016",
+  "coletado_em": "2026-11-07T18:38:16+00:00",
+  "linhas": 5570,
+  "sha256": "75f345dd38aabb5d94d76ebb45ee5050e1db9d4daa50a247cb87ce46e037a080",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2017.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2017",
+  "coletado_em": "2026-11-07T18:38:22+00:00",
+  "linhas": 5570,
+  "sha256": "0f016bfc2ff92b06e05282c138696dc9b413b6f2931655f3c24d37190a37f502",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2018.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2018",
+  "coletado_em": "2026-11-07T18:38:27+00:00",
+  "linhas": 5570,
+  "sha256": "d2c4deeba17ca7a879970051771877762678de953437681b5fe359332ea1f526",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2019.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2019",
+  "coletado_em": "2026-11-07T18:38:33+00:00",
+  "linhas": 5570,
+  "sha256": "da2dbe037750d67b7515b8c60b448bc427cbc661eae8916bcb665434790ed2ed",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2020.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2020",
+  "coletado_em": "2026-11-07T18:38:40+00:00",
+  "linhas": 5570,
+  "sha256": "4fe2ad3b1bafd740a952f5cdb0e9e2551a5d4d548a1b3b2b604850cffc31a1c5",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2021.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2021",
+  "coletado_em": "2026-11-07T18:38:46+00:00",
+  "linhas": 5570,
+  "sha256": "f8b15947a610ea2a66a733ef2deb0eae66fae5a5a6c33d90daee2257b4e5d758",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2022.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2022",
+  "coletado_em": "2026-11-07T18:38:52+00:00",
+  "linhas": 5570,
+  "sha256": "fa7dcef6dac3e85f4a172b4163fb0d0ebdee28769ebbddd28c8fe9b355887ea8",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2023.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2023",
+  "coletado_em": "2026-11-07T18:38:57+00:00",
+  "linhas": 5570,
+  "sha256": "a9f71ad2ed80102bc138fffe377b137524a5593f122d68dc4b769c99bd5723e3",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2024.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2024",
+  "coletado_em": "2026-11-07T18:34:59+00:00",
+  "linhas": 5570,
+  "sha256": "6884c91eca10aea61d91be0e91f8061930d5dd8c076fe29b1847c522e99a54b1",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/ppm/vacas_ordenhadas/2025.csv": {
+  "fonte": "IBGE/PPM tabela 94",
+  "url": "https://apisidra.ibge.gov.br/values/t/94/n6/all/v/107/p/2025",
+  "coletado_em": "2026-11-07T18:39:03+00:00",
+  "linhas": 5570,
+  "sha256": "2a9db67a5d9e722bb79c4ce63ac5a67213a280f9496c31bc8319021c4d5d7d32",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ }
+}
