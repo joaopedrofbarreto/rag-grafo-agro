@@ -1,0 +1,44 @@
+Relatório: fermentação entérica (CH4) no SEEG 13 municipal
+
+Linhas por UF:
+  AC: 198
+  AL: 1035
+  AM: 558
+  AP: 144
+  BA: 4545
+  CE: 1656
+  DF: 9
+  ES: 702
+  GO: 2376
+  MA: 2250
+  MG: 9153
+  MS: 999
+  MT: 1836
+  NA: 0
+  PA: 1359
+  PB: 2142
+  PE: 1953
+  PI: 2475
+  PR: 3681
+  RJ: 828
+  RN: 1647
+  RO: 477
+  RR: 135
+  RS: 5733
+  SC: 2655
+  SE: 882
+  SP: 7740
+  TO: 1485
+
+Tipos em 'Produto ou sistema' (com 'Detalhamento') e número de linhas:
+  Asinino / Animal: 6517
+  Bubalino / Animal: 6517
+  Caprino / Animal: 6517
+  Equino / Animal: 6517
+  Gado de corte / Animal: 6517
+  Gado de leite / Animal: 6517
+  Muar / Animal: 6517
+  Ovino / Animal: 6517
+  Suínos / Animal: 6517
+
+RESPOSTA: a base separa o gado de leite: [('Gado de leite', 'Animal')]

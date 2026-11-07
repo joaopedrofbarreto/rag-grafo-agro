@@ -40,3 +40,67 @@ que foi observado, onde, e o que precisa ser feito com ele.
 - **Ação:** o município entra no grafo, mas sem observações de pecuária.
   Na consulta, responder "a PPM não tem dados para este município", e não
   "zero vacas" (semanas 3 e 5).
+
+## 5. SEEG: pasta "NA" (Não Alocado)
+
+- **Observado:** além das 27 UFs, a base "CSV por cidades" tem uma pasta "NA".
+- **Confirmado na documentação do SEEG** ("Seeg 13 Municípios - leia antes"):
+  "NA" significa "Não Alocado", emissões que não são atribuídas a um estado,
+  município ou bioma.
+- **Ação:** não usada no projeto, que trabalha com municípios. Mencionar ao
+  explicar por que a soma dos municípios não fecha com o total nacional.
+
+## 6. SEEG: estrutura e regras da base municipal
+
+- **Fonte:** documento "Seeg 13 Municípios - leia antes" (versão 13, dez/2025).
+- **Organização:** uma pasta por UF, com cinco arquivos: `gases.csv` (cada gás
+  na sua unidade) e `ar2`, `ar4`, `ar5`, `ar6` (CO2e em GWP e GTP, pelos
+  relatórios 2, 4, 5 e 6 do IPCC). O projeto usa o `gases.csv`.
+- **Formato:** CSV em UTF-8, separado por vírgula, decimal com ponto; uma coluna
+  por ano (1970 a 2024).
+- **Município × bioma:** os dados são agregados por município e bioma; um
+  município em dois biomas pode ter mais de uma linha. Somar os biomas para
+  obter o total do município.
+- **Sinal:** remoções têm sinal negativo (campo "Emissões/Remoções/Bunker").
+- **NCI:** emissões e remoções "Não Contabilizadas no Inventário" vêm separadas.
+  Decidir se entram (proposta: não, para manter comparabilidade com o inventário).
+- **Série histórica:** nacional de 1970 a 2024 para a agropecuária, mas a
+  alocação em municípios nem sempre cobre toda a série. Anos sem dado
+  municipal devem gerar abstenção, não zero.
+- **Citação exigida:** "Fonte: Sistema de Estimativa de Emissões e Remoções de
+  Gases de Efeito Estufa (SEEG) - Observatório do Clima (OC), 2024/v13".
+
+## 7. SEEG: municípios identificados por nome, sem código IBGE
+
+- **Observado:** a coluna "Cidade" traz o nome com a UF, como
+  "Brasília de Minas (MG)", e nenhum código IBGE.
+- **Conclusão:** para ligar o SEEG à PPM e à malha territorial, é preciso
+  casar nomes com códigos, tratando acentos, grafias e homônimos entre UFs.
+- **Ação:** casamento nome → código na limpeza (semana 2), registrando os
+  casos que não casarem.
+
+## 8. SEEG: zeros antes da criação do município
+
+- **Observado:** Catuti (MG) e Cônego Marinho (MG) têm 0,0 nos primeiros anos
+  da série e valores depois.
+- **Hipótese:** os dois municípios foram criados nos anos 1990; o zero antes
+  disso indicaria "o município não existia", e não "emissão zero".
+- **Ação:** como o projeto usa 2010 a 2024, o efeito é pequeno, mas o caso
+  mostra que zero e ausência podem se confundir. Confirmar com a data de
+  criação dos municípios se for usar séries antigas.
+
+## 9. SEEG: fermentação entérica separada por animal (resposta da semana 1)
+
+- **Observado:** na fermentação entérica (CH4), a coluna "Produto ou sistema"
+  separa 9 tipos: asinino, bubalino, caprino, equino, gado de corte,
+  gado de leite, muar, ovino e suínos.
+- **Cada tipo tem 6.517 linhas**, uma por combinação de município e bioma
+  (5.570 municípios; os que ficam em mais de um bioma têm mais de uma linha).
+- **A pasta NA não tem fermentação entérica:** toda a emissão está alocada
+  em municípios.
+- **Conclusão:** a emissão do gado de leite existe por município, então a
+  emissão por litro de leite é calculável direto (SEEG "Gado de leite" ÷
+  PPM tabela 74), sem rateio.
+- **Ação:** usar "Gado de leite" como indicador próprio no grafo (semana 2);
+  somar os biomas para o total do município.
+- **Relatório completo:** `docs/relatorio_seeg_fermentacao_enterica.txt`.

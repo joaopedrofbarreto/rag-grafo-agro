@@ -390,5 +390,229 @@
   "linhas": 5570,
   "sha256": "2a9db67a5d9e722bb79c4ce63ac5a67213a280f9496c31bc8319021c4d5d7d32",
   "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/seeg/AC/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:55+00:00",
+  "linhas": 10642,
+  "sha256": "a28a32f010a74a3bf8af2bbb0882f61fe97fe96be54c3bb4b1d6314c6d706321",
+  "obs": ""
+ },
+ "data/raw/seeg/AL/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:55+00:00",
+  "linhas": 41154,
+  "sha256": "16543b14386b02563df032ca0732859237d340f10b145328ad94f2e929f2f384",
+  "obs": ""
+ },
+ "data/raw/seeg/AM/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:55+00:00",
+  "linhas": 31219,
+  "sha256": "bc85a03f319b15542df03deb9b9fdf44f7f31b69cc9c0a243aab7b4d275684b8",
+  "obs": ""
+ },
+ "data/raw/seeg/AP/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:55+00:00",
+  "linhas": 8905,
+  "sha256": "9ebdac4ba957c31314ca44a2353aa60a750548c5bd59e03ccaf123c4da18b4a6",
+  "obs": ""
+ },
+ "data/raw/seeg/BA/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:56+00:00",
+  "linhas": 194240,
+  "sha256": "fc41582f097d06bcb96de1de71989506cb1a40357c48a3c1f96625d1eab235dd",
+  "obs": ""
+ },
+ "data/raw/seeg/CE/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:56+00:00",
+  "linhas": 79861,
+  "sha256": "245580b6b6026809c48a1fbdd705270c77ca95fba45dbdad5b3796a91ab3e275",
+  "obs": ""
+ },
+ "data/raw/seeg/DF/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:56+00:00",
+  "linhas": 1689,
+  "sha256": "fec3ad3930f3e83b5296c5dafde1e44945276564df36eb9c0e1e9743b2c42033",
+  "obs": ""
+ },
+ "data/raw/seeg/ES/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:56+00:00",
+  "linhas": 42086,
+  "sha256": "54bae5f21b4103e9ad68ea69b19e678913bff83167431ec82d85dc3ff99d5c4d",
+  "obs": ""
+ },
+ "data/raw/seeg/GO/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:57+00:00",
+  "linhas": 139877,
+  "sha256": "b2ef6c1169235c78a045166108fc2fcc1a1985a061eeb61d4aa68c9eff17cd9f",
+  "obs": ""
+ },
+ "data/raw/seeg/MA/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:57+00:00",
+  "linhas": 108615,
+  "sha256": "7b3a3f19400b259b88066d61c89fc4229cda2640b7b10824238a49fb68f1ec97",
+  "obs": ""
+ },
+ "data/raw/seeg/MG/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:58+00:00",
+  "linhas": 441478,
+  "sha256": "38f3fcc73111c1813b7d8eeafaf244149eb90fd37965258ab0ee6af37c3d4a10",
+  "obs": ""
+ },
+ "data/raw/seeg/MS/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:11:59+00:00",
+  "linhas": 63353,
+  "sha256": "b42fdd1f710e2bb6fbcc1e21c1b7c8a16a2087ff39ccdba8c2bc1ed52ae9b3e4",
+  "obs": ""
+ },
+ "data/raw/seeg/MT/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:00+00:00",
+  "linhas": 120297,
+  "sha256": "2e070ecf955dc6e8300335ec96b71b3bca4cd7bfe1589d64e44c763075eb7970",
+  "obs": ""
+ },
+ "data/raw/seeg/NA/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:00+00:00",
+  "linhas": 2455,
+  "sha256": "41151cf254739ec8743738d1605c7bbbf39de038d5153fc4ff063fc41d27c33f",
+  "obs": "NA = Não Alocado (documentação do SEEG)"
+ },
+ "data/raw/seeg/PA/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:00+00:00",
+  "linhas": 80874,
+  "sha256": "c6fbe89be5f3ace41ff4d139cee14d96ffce07dcdfafdc707334b734a8a6c9e4",
+  "obs": ""
+ },
+ "data/raw/seeg/PB/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:01+00:00",
+  "linhas": 79280,
+  "sha256": "0cdbfa5ca797a28d9812f3ac78c6ff9c3e1ded4d777855641debd377a77e37ee",
+  "obs": ""
+ },
+ "data/raw/seeg/PE/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:01+00:00",
+  "linhas": 80398,
+  "sha256": "eb8b32748b94ee93586b1f759389dcba4470db986ce5305d63b75e3bd822d3eb",
+  "obs": ""
+ },
+ "data/raw/seeg/PI/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:01+00:00",
+  "linhas": 96576,
+  "sha256": "c0e27ccea9eede4fcfb678851491fd7d269b2a247bc02e8ad98dd100527668f2",
+  "obs": ""
+ },
+ "data/raw/seeg/PR/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:02+00:00",
+  "linhas": 183667,
+  "sha256": "63ebc30af821527f5b93079ed92f95c6f0d02561c5fa7508819cc68f331ef7a6",
+  "obs": ""
+ },
+ "data/raw/seeg/RJ/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:02+00:00",
+  "linhas": 46931,
+  "sha256": "626fb1abc94a46cb9527423f4efbcb1448b5ef9ec49b34e0ce6b313eda763179",
+  "obs": ""
+ },
+ "data/raw/seeg/RN/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:03+00:00",
+  "linhas": 65811,
+  "sha256": "78408cf18e70a9c661be755563f9f9ce721f727ee63cb234ef762643143f4d3a",
+  "obs": ""
+ },
+ "data/raw/seeg/RO/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:03+00:00",
+  "linhas": 28500,
+  "sha256": "c92dbcf18fcaafd178e84c534281543200dad094237630aa8dbaf6af224efc47",
+  "obs": ""
+ },
+ "data/raw/seeg/RR/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:03+00:00",
+  "linhas": 9506,
+  "sha256": "a8ba38a643e23f21f4adc8e537d784a07fe3faa3c2fc3a7fb37c4bbcc25410d9",
+  "obs": ""
+ },
+ "data/raw/seeg/RS/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:04+00:00",
+  "linhas": 261100,
+  "sha256": "64c5996a100a79c9f246f0772cc70846234383573ded19c536b2fe42f5a9107b",
+  "obs": ""
+ },
+ "data/raw/seeg/SC/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:04+00:00",
+  "linhas": 131932,
+  "sha256": "d932185fead40753526d1505d0350d8cda895ae44184c15b21737d17cf4ab274",
+  "obs": ""
+ },
+ "data/raw/seeg/SE/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:05+00:00",
+  "linhas": 35882,
+  "sha256": "d0df62938dfbdb0b0cf00739077ea651997bbb3318f47ada7fddafa9a5e5a3fb",
+  "obs": ""
+ },
+ "data/raw/seeg/SP/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:05+00:00",
+  "linhas": 384089,
+  "sha256": "4de1985e7aff190b52cd6e20fead9ae9030d770ad4c851e5b00836446ee08439",
+  "obs": ""
+ },
+ "data/raw/seeg/TO/gases.csv": {
+  "fonte": "SEEG - Observatório do Clima (OC), 2024/v13",
+  "url": "https://seeg.eco.br/dados/ (CSV por cidades, baixado manualmente)",
+  "coletado_em": "2026-11-07T20:12:06+00:00",
+  "linhas": 74580,
+  "sha256": "e5073d222931b41eb86fbaca3389cdd91c992febc02b8a81a1fe58bfde8001cd",
+  "obs": ""
  }
 }
