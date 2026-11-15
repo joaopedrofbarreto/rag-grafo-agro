@@ -1,0 +1,2383 @@
+cod,valor,situacao,indicador,ano,explicacao,uf,nome
+1300029,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,AM,Alvarães
+1302801,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,AM,Maraã
+1304104,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,AM,Tapauá
+1504000,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,PA,Limoeiro do Ajuru
+1504752,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,PA,Mojuí dos Campos
+1507706,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,PA,São Sebastião da Boa Vista
+2614204,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,PE,Sirinhaém
+2700607,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,AL,Barra de São Miguel
+2707800,...,nao_disponivel,vacas_ordenhadas,2010,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,vacas_ordenhadas,2010,buraco_real,MG,Belo Horizonte
+3129806,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,MG,Ibirité
+3140159,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,MG,Mário Campos
+3165537,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,MG,Sarzedo
+3300258,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,vacas_ordenhadas,2010,buraco_real,RJ,Porto Real
+3305109,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Caieiras
+3509502,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,SP,Campinas
+3510500,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Carapicuíba
+3512209,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,SP,Conchal
+3512803,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2010,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2010,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Osasco
+3536208,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,SP,Pariquera-Açu
+3536505,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,SP,São Paulo
+3550704,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2010,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,SC,Balneário Rincão
+4309159,...,nao_disponivel,vacas_ordenhadas,2010,sem_producao_leite,RS,Gramado Xavier
+4314548,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,vacas_ordenhadas,2010,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2010,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,AM,Alvarães
+1302801,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,AM,Maraã
+1504000,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,PA,Limoeiro do Ajuru
+1504752,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,PA,Mojuí dos Campos
+1507706,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,PA,São Sebastião da Boa Vista
+2100204,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,MA,Alcântara
+2700607,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,AL,Barra de São Miguel
+2707800,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,MG,Belo Horizonte
+3129806,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,MG,Ibirité
+3140159,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,MG,Mário Campos
+3144805,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,MG,Nova Lima
+3153905,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,MG,Raposos
+3165537,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,MG,Sarzedo
+3300258,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,RJ,Porto Real
+3305109,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Caieiras
+3509502,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,SP,Campinas
+3510609,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Carapicuíba
+3512209,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,SP,Conchal
+3512803,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2011,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Osasco
+3536505,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,vacas_ordenhadas,2011,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,SC,Balneário Rincão
+4309159,...,nao_disponivel,vacas_ordenhadas,2011,sem_producao_leite,RS,Gramado Xavier
+4314548,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,vacas_ordenhadas,2011,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2011,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,AM,Alvarães
+1302801,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,AM,Maraã
+1500107,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,PA,Abaetetuba
+1502608,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,PA,Colares
+1504000,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,PA,Limoeiro do Ajuru
+1504752,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,PA,Mojuí dos Campos
+1507706,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,PA,São Sebastião da Boa Vista
+2100204,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,MA,Alcântara
+2700607,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,AL,Barra de São Miguel
+2707800,...,nao_disponivel,vacas_ordenhadas,2012,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,vacas_ordenhadas,2012,buraco_real,MG,Belo Horizonte
+3300258,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,RJ,Belford Roxo
+3303203,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,RJ,Porto Real
+3305109,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Caieiras
+3510609,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2012,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2012,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2012,sem_producao_leite,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,vacas_ordenhadas,2012,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,vacas_ordenhadas,2012,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2012,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,AM,Alvarães
+1302801,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,AM,Maraã
+1502608,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,PA,Colares
+1504000,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,PA,Limoeiro do Ajuru
+1507706,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,PA,São Sebastião da Boa Vista
+1507953,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,PA,Tailândia
+2100204,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,MA,Alcântara
+2700607,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,AL,Barra de São Miguel
+2702207,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,AL,Coqueiro Seco
+2707800,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,AL,Roteiro
+2901106,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,Amélia Rodrigues
+2919926,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,BA,Madre de Deus
+2928604,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,Santo Amaro
+2929503,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,São Sebastião do Passé
+2929750,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,Saubara
+2931400,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,Teodoro Sampaio
+2931707,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,BA,Terra Nova
+3106200,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,MG,Belo Horizonte
+3300258,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Águas de São Pedro
+3502309,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,SP,Anhembi
+3505708,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Cajati
+3510609,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Ilha Comprida
+3521200,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Iporanga
+3522109,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2013,buraco_real,SP,São Paulo
+3550704,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,vacas_ordenhadas,2013,sem_dado_no_ano,SC,Balneário Rincão
+4301636,...,nao_disponivel,vacas_ordenhadas,2013,sem_producao_leite,RS,Balneário Pinhal
+5101837,...,nao_disponivel,vacas_ordenhadas,2013,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2013,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AM,Alvarães
+1301951,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AM,Itamarati
+1302801,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AM,Maraã
+1500800,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,PA,Ananindeua
+1502608,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,PA,Colares
+1504000,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,PA,Limoeiro do Ajuru
+1507706,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,PA,São Sebastião da Boa Vista
+1507953,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,PA,Tailândia
+2100204,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,MA,Alcântara
+2605459,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,PE,Fernando de Noronha
+2700607,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AL,Barra de São Miguel
+2702207,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AL,Coqueiro Seco
+2706448,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,AL,Paripueira
+2707800,...,nao_disponivel,vacas_ordenhadas,2014,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2014,buraco_real,BA,Madre de Deus
+3300258,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Cajati
+3510500,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Ilha Comprida
+3521200,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,SP,Iporanga
+3522109,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2014,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Praia Grande
+3541059,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,SP,Pratânia
+3547304,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2014,buraco_real,SP,São Paulo
+3550704,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2014,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,SC,Balneário Rincão
+4301636,...,nao_disponivel,vacas_ordenhadas,2014,sem_producao_leite,RS,Balneário Pinhal
+5101837,...,nao_disponivel,vacas_ordenhadas,2014,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2014,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AM,Alvarães
+1300409,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AM,Barcelos
+1300631,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,AM,Beruri
+1301803,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AM,Ipixuna
+1302207,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AM,Juruá
+1302801,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AM,Maraã
+1303601,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,AM,Santa Isabel do Rio Negro
+1500800,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,PA,Ananindeua
+1502608,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,PA,Colares
+1504000,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,PA,Limoeiro do Ajuru
+1507706,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,PA,São Sebastião da Boa Vista
+1507953,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,PA,Tailândia
+2100204,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,MA,Alcântara
+2700607,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AL,Barra de São Miguel
+2702207,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AL,Coqueiro Seco
+2706448,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,AL,Paripueira
+2707800,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,SP,Americana
+3505708,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Cajamar
+3510609,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Ilha Comprida
+3521200,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,SP,Iporanga
+3522109,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,SP,Santa Bárbara d'Oeste
+3547304,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2015,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2015,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,SC,Balneário Rincão
+4301636,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,RS,Balneário Pinhal
+4304671,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,RS,Capivari do Sul
+4305454,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,RS,Cidreira
+4312500,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,RS,Mostardas
+4321352,...,nao_disponivel,vacas_ordenhadas,2015,sem_producao_leite,RS,Tavares
+5101837,...,nao_disponivel,vacas_ordenhadas,2015,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2015,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AM,Alvarães
+1300409,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AM,Barcelos
+1301803,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AM,Ipixuna
+1302207,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AM,Juruá
+1302801,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AM,Maraã
+1303601,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,AM,Santa Isabel do Rio Negro
+1500800,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,PA,Ananindeua
+1502608,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,PA,Colares
+1504000,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,PA,Limoeiro do Ajuru
+1507706,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,PA,São Sebastião da Boa Vista
+1507953,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,PA,Tailândia
+2100204,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,MA,Alcântara
+2700607,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AL,Barra de São Miguel
+2706448,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,AL,Paripueira
+2919926,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,Americana
+3503604,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,Cajamar
+3510609,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2016,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2016,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,SC,Balneário Rincão
+4301636,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,RS,Balneário Pinhal
+4304671,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,RS,Capivari do Sul
+4305454,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,RS,Cidreira
+4321352,...,nao_disponivel,vacas_ordenhadas,2016,sem_producao_leite,RS,Tavares
+5101837,...,nao_disponivel,vacas_ordenhadas,2016,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2016,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Alvarães
+1300201,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Atalaia do Norte
+1302207,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Juruá
+1302801,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Maraã
+1303601,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Santo Antônio do Içá
+1303809,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,São Gabriel da Cachoeira
+1303908,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,São Paulo de Olivença
+1304237,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AM,Tonantins
+1502608,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,PA,Colares
+1507706,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,PA,São Sebastião da Boa Vista
+2700607,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AL,Barra de São Miguel
+2702207,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AL,Coqueiro Seco
+2703759,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AL,Jequiá da Praia
+2706448,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AL,Paripueira
+2707800,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,AL,Roteiro
+2919926,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,Americana
+3503604,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,SP,Caieiras
+3510609,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2017,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2017,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2017,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,vacas_ordenhadas,2017,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2017,ausente_da_tabela,SP,São Caetano do Sul
+1303908,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,AM,São Paulo de Olivença
+1502608,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,PA,Colares
+1507706,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,PA,São Sebastião da Boa Vista
+2604809,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,PE,Cortês
+2605202,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,PE,Escada
+2611903,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,PE,Rio Formoso
+2700607,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,AL,Barra de São Miguel
+2702207,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,AL,Coqueiro Seco
+2703759,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,AL,Jequiá da Praia
+2706448,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,AL,Paripueira
+2919926,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,Americana
+3503604,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,SP,Caieiras
+3510609,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2018,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2018,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2018,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,vacas_ordenhadas,2018,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2018,ausente_da_tabela,SP,São Caetano do Sul
+1300409,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,AM,Barcelos
+1502608,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,PA,Colares
+1507706,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,PA,São Sebastião da Boa Vista
+2611903,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,PE,Rio Formoso
+2919926,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,SP,Americana
+3505708,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,Caieiras
+3510609,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,São Paulo
+3550704,...,nao_disponivel,vacas_ordenhadas,2019,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2019,sem_dado_no_ano,SP,Vargem Grande Paulista
+4216602,...,nao_disponivel,vacas_ordenhadas,2019,sem_producao_leite,SC,São José
+5101837,...,nao_disponivel,vacas_ordenhadas,2019,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2019,ausente_da_tabela,SP,São Caetano do Sul
+1300409,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Barcelos
+1300631,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Beruri
+1301001,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Carauari
+1301407,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Eirunepé
+1301951,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Itamarati
+1303601,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AM,Santa Isabel do Rio Negro
+1507706,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,PA,São Sebastião da Boa Vista
+2611903,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,PE,Rio Formoso
+2702207,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,AL,Coqueiro Seco
+2919926,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Americana
+3505708,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,Caieiras
+3510609,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Embu-Guaçu
+3515707,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Ferraz de Vasconcelos
+3518701,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,Poá
+3541000,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,São Paulo
+3550704,...,nao_disponivel,vacas_ordenhadas,2020,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2020,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2020,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,vacas_ordenhadas,2020,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2020,ausente_da_tabela,SP,São Caetano do Sul
+1300060,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Amaturá
+1300201,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Atalaia do Norte
+1300409,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Barcelos
+1300631,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Beruri
+1300839,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Caapiranga
+1301001,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Carauari
+1301407,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Eirunepé
+1301803,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,AM,Ipixuna
+1301951,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,AM,Itamarati
+1303205,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Novo Airão
+1303601,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Santo Antônio do Içá
+1303908,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,São Paulo de Olivença
+1304237,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,AM,Tonantins
+1507706,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,PA,São Sebastião da Boa Vista
+2607208,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,PE,Ipojuca
+2611903,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,PE,Rio Formoso
+2919926,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,RJ,Nilópolis
+3303302,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,RJ,Niterói
+3305109,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Ilha Comprida
+3521002,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Iperó
+3522109,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,São Lourenço da Serra
+3550605,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,São Roque
+3550704,...,nao_disponivel,vacas_ordenhadas,2021,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2021,sem_dado_no_ano,SP,Vargem Grande Paulista
+4203956,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SC,Capivari de Baixo
+4205407,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SC,Florianópolis
+4207304,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SC,Imbituba
+4218004,...,nao_disponivel,vacas_ordenhadas,2021,sem_producao_leite,SC,Tijucas
+5101837,...,nao_disponivel,vacas_ordenhadas,2021,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2021,ausente_da_tabela,SP,São Caetano do Sul
+1300060,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Amaturá
+1300201,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Atalaia do Norte
+1300409,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Barcelos
+1300607,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Benjamin Constant
+1300631,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Beruri
+1300839,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Caapiranga
+1301001,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Carauari
+1301407,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Eirunepé
+1301803,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,AM,Ipixuna
+1301951,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,AM,Itamarati
+1302207,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Juruá
+1303205,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Novo Airão
+1303601,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Santo Antônio do Içá
+1303908,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,São Paulo de Olivença
+1304062,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Tabatinga
+1304237,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Tonantins
+1304260,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AM,Uarini
+1507706,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,PA,São Sebastião da Boa Vista
+2604809,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,PE,Cortês
+2611903,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,PE,Rio Formoso
+2700508,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AL,Barra de Santo Antônio
+2702207,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AL,Coqueiro Seco
+2706448,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,AL,Paripueira
+2919926,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,RJ,Nilópolis
+3303302,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,RJ,Niterói
+3305109,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Águas de São Pedro
+3502754,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Guarulhos
+3519071,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Ilha Comprida
+3521002,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Iperó
+3522109,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Juquitiba
+3528403,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Mairinque
+3531100,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,Poá
+3541000,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,São Lourenço da Serra
+3550605,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,São Roque
+3550704,...,nao_disponivel,vacas_ordenhadas,2022,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2022,sem_dado_no_ano,SP,Vargem Grande Paulista
+4203956,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SC,Capivari de Baixo
+4205407,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SC,Florianópolis
+4207304,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SC,Imbituba
+4218004,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,SC,Tijucas
+4307708,...,nao_disponivel,vacas_ordenhadas,2022,sem_producao_leite,RS,Esteio
+5101837,...,nao_disponivel,vacas_ordenhadas,2022,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2022,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Alvarães
+1300060,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Amaturá
+1300201,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Atalaia do Norte
+1300409,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Barcelos
+1300607,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Benjamin Constant
+1300631,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Beruri
+1300839,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Caapiranga
+1301001,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Carauari
+1301803,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Ipixuna
+1301951,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Itamarati
+1302207,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Juruá
+1302801,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Maraã
+1303601,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Santo Antônio do Içá
+1303809,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,São Gabriel da Cachoeira
+1303908,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,São Paulo de Olivença
+1304062,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Tabatinga
+1304237,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Tonantins
+1304260,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,AM,Uarini
+2503209,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,PB,Cabedelo
+2604809,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,PE,Cortês
+2611903,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,PE,Rio Formoso
+2919926,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,RJ,Nilópolis
+3303302,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,RJ,Niterói
+3305109,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Águas de São Pedro
+3501152,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Alumínio
+3501608,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Americana
+3502754,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Guarulhos
+3518859,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Guatapará
+3519071,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Ilha Comprida
+3521002,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Iperó
+3522109,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Juquitiba
+3528403,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Mairinque
+3531100,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,Poá
+3541000,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,São Lourenço da Serra
+3550605,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,São Roque
+3550704,...,nao_disponivel,vacas_ordenhadas,2023,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Taboão da Serra
+3553500,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Tapiraí
+3555406,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2023,sem_dado_no_ano,SP,Vargem Grande Paulista
+4203956,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SC,Capivari de Baixo
+4205407,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SC,Florianópolis
+4207304,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SC,Imbituba
+4218004,...,nao_disponivel,vacas_ordenhadas,2023,sem_producao_leite,SC,Tijucas
+5101837,...,nao_disponivel,vacas_ordenhadas,2023,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2023,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Alvarães
+1300060,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Amaturá
+1300201,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Atalaia do Norte
+1300409,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Barcelos
+1300607,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Benjamin Constant
+1300839,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Caapiranga
+1301001,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Carauari
+1301803,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Ipixuna
+1301951,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Itamarati
+1303601,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Santo Antônio do Içá
+1303809,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,São Gabriel da Cachoeira
+1303908,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,São Paulo de Olivença
+1304062,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,AM,Tabatinga
+1507706,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,PA,São Sebastião da Boa Vista
+2100204,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Alcântara
+2101251,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Bacabeira
+2101707,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Barreirinhas
+2102374,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Cachoeira Grande
+2105005,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Humberto de Campos
+2105104,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Icatu
+2107100,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Morros
+2109205,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Presidente Juscelino
+2109403,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Primeira Cruz
+2109601,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Rosário
+2110278,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,MA,Santo Amaro do Maranhão
+2503209,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,PB,Cabedelo
+2604809,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,PE,Cortês
+2611903,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,PE,Rio Formoso
+2919926,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,RJ,Nilópolis
+3303302,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,RJ,Niterói
+3305109,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Águas de São Pedro
+3501152,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Alumínio
+3501608,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,SP,Americana
+3502754,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Guarulhos
+3518859,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Guatapará
+3519071,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Ilha Comprida
+3521002,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Iperó
+3522109,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Juquitiba
+3528403,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Mairinque
+3531100,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,vacas_ordenhadas,2024,buraco_real,SP,Poá
+3541000,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,São Lourenço da Serra
+3550605,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,São Roque
+3551009,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Taboão da Serra
+3553500,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Tapiraí
+3555406,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2024,sem_dado_no_ano,SP,Vargem Grande Paulista
+4202008,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SC,Balneário Camboriú
+4203956,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SC,Capivari de Baixo
+4205407,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SC,Florianópolis
+4208302,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SC,Itapema
+4218004,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,SC,Tijucas
+4303103,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,RS,Cachoeirinha
+4304606,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,RS,Canoas
+4307708,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,RS,Esteio
+4320008,...,nao_disponivel,vacas_ordenhadas,2024,sem_producao_leite,RS,Sapucaia do Sul
+5101837,...,nao_disponivel,vacas_ordenhadas,2024,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,vacas_ordenhadas,2024,ausente_da_tabela,SP,São Caetano do Sul
+1300029,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Alvarães
+1300060,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Amaturá
+1300201,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Atalaia do Norte
+1300409,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Barcelos
+1300607,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Benjamin Constant
+1301001,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Carauari
+1301654,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Guajará
+1301803,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Ipixuna
+1301951,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Itamarati
+1303601,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Santa Isabel do Rio Negro
+1303700,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Santo Antônio do Içá
+1303809,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,São Gabriel da Cachoeira
+1303908,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,São Paulo de Olivença
+1304062,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,AM,Tabatinga
+1500800,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,PA,Ananindeua
+1502608,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,PA,Colares
+1504422,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,PA,Marituba
+1507706,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,PA,São Sebastião da Boa Vista
+2100204,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Alcântara
+2101251,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Bacabeira
+2101707,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Barreirinhas
+2102374,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Cachoeira Grande
+2105005,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Humberto de Campos
+2105104,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Icatu
+2107100,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Morros
+2109205,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Presidente Juscelino
+2109403,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Primeira Cruz
+2109601,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Rosário
+2110278,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MA,Santo Amaro do Maranhão
+2503209,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,PB,Cabedelo
+2611903,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,PE,Rio Formoso
+2919926,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,BA,Madre de Deus
+3140159,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,MG,Mário Campos
+3157336,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,RJ,Arraial do Cabo
+3302700,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RJ,Maricá
+3302858,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,RJ,Nilópolis
+3303302,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RJ,Niterói
+3305109,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,RJ,São João de Meriti
+3500600,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Águas de São Pedro
+3501152,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Alumínio
+3501608,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,SP,Americana
+3502754,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Bertioga
+3510153,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Canitar
+3510609,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Guarulhos
+3518859,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Guatapará
+3519071,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Ilha Comprida
+3521002,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Iperó
+3522109,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Itanhaém
+3522208,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,vacas_ordenhadas,2025,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Osasco
+3537602,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Peruíbe
+3539103,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Poá
+3541000,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,São Lourenço da Serra
+3550605,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,São Roque
+3551009,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,São Vicente
+3552205,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Sorocaba
+3552809,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Taboão da Serra
+3553500,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Tapiraí
+3555406,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SP,Ubatuba
+3556453,...,nao_disponivel,vacas_ordenhadas,2025,sem_dado_no_ano,SP,Vargem Grande Paulista
+4202008,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Balneário Camboriú
+4203956,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Capivari de Baixo
+4205407,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Florianópolis
+4208302,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Itapema
+4211306,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Navegantes
+4216602,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,São José
+4218004,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,SC,Tijucas
+4303103,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RS,Cachoeirinha
+4304606,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RS,Canoas
+4307708,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RS,Esteio
+4320008,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RS,Sapucaia do Sul
+4323804,...,nao_disponivel,vacas_ordenhadas,2025,sem_producao_leite,RS,Xangri-lá
+3548807,,ausente,vacas_ordenhadas,2025,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,PA,Mojuí dos Campos
+2707800,...,nao_disponivel,producao_leite,2010,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,producao_leite,2010,buraco_real,MG,Belo Horizonte
+3300258,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,producao_leite,2010,buraco_real,RJ,Porto Real
+3305109,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Caieiras
+3510500,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Carapicuíba
+3512803,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,producao_leite,2010,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2010,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Osasco
+3536505,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,producao_leite,2010,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,producao_leite,2010,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2010,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,PA,Mojuí dos Campos
+2707800,...,nao_disponivel,producao_leite,2011,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,producao_leite,2011,buraco_real,MG,Belo Horizonte
+3129806,...,nao_disponivel,producao_leite,2011,buraco_real,MG,Ibirité
+3144805,...,nao_disponivel,producao_leite,2011,buraco_real,MG,Nova Lima
+3153905,...,nao_disponivel,producao_leite,2011,buraco_real,MG,Raposos
+3300258,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,producao_leite,2011,buraco_real,RJ,Porto Real
+3305109,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Caieiras
+3510609,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Carapicuíba
+3512803,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,producao_leite,2011,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2011,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Osasco
+3536505,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2011,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,producao_leite,2011,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2011,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,PA,Mojuí dos Campos
+2707800,...,nao_disponivel,producao_leite,2012,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,BA,Madre de Deus
+3106200,...,nao_disponivel,producao_leite,2012,buraco_real,MG,Belo Horizonte
+3300258,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,RJ,Belford Roxo
+3303203,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,RJ,Porto Real
+3305109,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Caieiras
+3510609,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Ilha Comprida
+3522109,...,nao_disponivel,producao_leite,2012,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2012,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2012,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,producao_leite,2012,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2012,ausente_da_tabela,SP,São Caetano do Sul
+2707800,...,nao_disponivel,producao_leite,2013,buraco_real,AL,Roteiro
+2901106,...,nao_disponivel,producao_leite,2013,buraco_real,BA,Amélia Rodrigues
+2919926,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,BA,Madre de Deus
+2928604,...,nao_disponivel,producao_leite,2013,buraco_real,BA,Santo Amaro
+2929503,...,nao_disponivel,producao_leite,2013,buraco_real,BA,São Sebastião do Passé
+2929750,...,nao_disponivel,producao_leite,2013,buraco_real,BA,Saubara
+2931400,...,nao_disponivel,producao_leite,2013,buraco_real,BA,Teodoro Sampaio
+2931707,...,nao_disponivel,producao_leite,2013,buraco_real,BA,Terra Nova
+3106200,...,nao_disponivel,producao_leite,2013,buraco_real,MG,Belo Horizonte
+3300258,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,RJ,Arraial do Cabo
+3303203,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Cajati
+3510609,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Ilha Comprida
+3521200,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Iporanga
+3522109,...,nao_disponivel,producao_leite,2013,buraco_real,SP,Itanhaém
+3522208,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2013,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2013,buraco_real,SP,São Paulo
+3550704,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,producao_leite,2013,sem_dado_no_ano,SC,Balneário Rincão
+5101837,...,nao_disponivel,producao_leite,2013,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2013,ausente_da_tabela,SP,São Caetano do Sul
+2605459,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,PE,Fernando de Noronha
+2707800,...,nao_disponivel,producao_leite,2014,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,producao_leite,2014,buraco_real,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Cajati
+3510500,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2014,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2014,buraco_real,SP,São Paulo
+3550704,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,producao_leite,2014,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2014,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2014,ausente_da_tabela,SP,São Caetano do Sul
+1300631,...,nao_disponivel,producao_leite,2015,buraco_real,AM,Beruri
+1303601,...,nao_disponivel,producao_leite,2015,buraco_real,AM,Santa Isabel do Rio Negro
+2707800,...,nao_disponivel,producao_leite,2015,buraco_real,AL,Roteiro
+2919926,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2015,buraco_real,SP,Americana
+3505708,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Cajamar
+3510609,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2015,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,producao_leite,2015,buraco_real,SP,Santa Bárbara d'Oeste
+3547304,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2015,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,producao_leite,2015,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2015,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2015,ausente_da_tabela,SP,São Caetano do Sul
+1303601,...,nao_disponivel,producao_leite,2016,buraco_real,AM,Santa Isabel do Rio Negro
+2919926,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2016,buraco_real,SP,Americana
+3503604,...,nao_disponivel,producao_leite,2016,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,producao_leite,2016,buraco_real,SP,Cajamar
+3510609,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Mairiporã
+3531100,...,nao_disponivel,producao_leite,2016,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,producao_leite,2016,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2016,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,producao_leite,2016,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2016,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2016,ausente_da_tabela,SP,São Caetano do Sul
+1303601,...,nao_disponivel,producao_leite,2017,buraco_real,AM,Santa Isabel do Rio Negro
+2919926,...,nao_disponivel,producao_leite,2017,buraco_real,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2017,buraco_real,SP,Americana
+3503604,...,nao_disponivel,producao_leite,2017,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2017,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2017,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,producao_leite,2017,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2017,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2017,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2017,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2017,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,producao_leite,2018,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2018,buraco_real,SP,Americana
+3503604,...,nao_disponivel,producao_leite,2018,buraco_real,SP,Areiópolis
+3505708,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2018,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2018,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Praia Grande
+3545803,...,nao_disponivel,producao_leite,2018,buraco_real,SP,Santa Bárbara d'Oeste
+3547809,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,São Lourenço da Serra
+3550308,...,nao_disponivel,producao_leite,2018,buraco_real,SP,São Paulo
+3551009,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2018,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2018,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2018,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,producao_leite,2019,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2019,buraco_real,SP,Americana
+3505708,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2019,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2019,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2019,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2019,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2019,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2019,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2019,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Americana
+3505708,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Embu-Guaçu
+3515707,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Ferraz de Vasconcelos
+3518701,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,producao_leite,2020,buraco_real,SP,Poá
+3541000,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2020,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2020,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2020,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2020,ausente_da_tabela,SP,São Caetano do Sul
+1301803,...,nao_disponivel,producao_leite,2021,buraco_real,AM,Ipixuna
+1301951,...,nao_disponivel,producao_leite,2021,buraco_real,AM,Itamarati
+2919926,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,producao_leite,2021,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,producao_leite,2021,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Águas de São Pedro
+3505708,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2021,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2021,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2021,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Santo André
+3548708,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2021,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2021,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2021,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2021,ausente_da_tabela,SP,São Caetano do Sul
+1301803,...,nao_disponivel,producao_leite,2022,buraco_real,AM,Ipixuna
+1301951,...,nao_disponivel,producao_leite,2022,buraco_real,AM,Itamarati
+1303601,...,nao_disponivel,producao_leite,2022,buraco_real,AM,Santa Isabel do Rio Negro
+2919926,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,producao_leite,2022,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,producao_leite,2022,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,producao_leite,2022,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Águas de São Pedro
+3502754,...,nao_disponivel,producao_leite,2022,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2022,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2022,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2022,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,producao_leite,2022,buraco_real,SP,Poá
+3541000,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Santo André
+3548708,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2022,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2022,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2022,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2022,ausente_da_tabela,SP,São Caetano do Sul
+2503209,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,PB,Cabedelo
+2919926,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,producao_leite,2023,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,producao_leite,2023,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Americana
+3502754,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Ilhabela
+3520426,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,producao_leite,2023,buraco_real,SP,Poá
+3541000,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,producao_leite,2023,buraco_real,SP,São Sebastião
+3551009,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2023,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2023,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2023,ausente_da_tabela,SP,São Caetano do Sul
+2503209,...,nao_disponivel,producao_leite,2024,buraco_real,PB,Cabedelo
+2919926,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,BA,Madre de Deus
+3300258,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,RJ,Arraial do Cabo
+3300456,...,nao_disponivel,producao_leite,2024,buraco_real,RJ,Belford Roxo
+3302858,...,nao_disponivel,producao_leite,2024,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2024,buraco_real,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2024,buraco_real,SP,Americana
+3502754,...,nao_disponivel,producao_leite,2024,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2024,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2024,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,producao_leite,2024,buraco_real,SP,Poá
+3541000,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2024,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,producao_leite,2024,municipio_nao_existia,MT,Boa Esperança do Norte
+3548807,,ausente,producao_leite,2024,ausente_da_tabela,SP,São Caetano do Sul
+2503209,...,nao_disponivel,producao_leite,2025,buraco_real,PB,Cabedelo
+2919926,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,BA,Madre de Deus
+3157336,...,nao_disponivel,producao_leite,2025,buraco_real,MG,Santa Cruz de Minas
+3300258,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,RJ,Arraial do Cabo
+3302858,...,nao_disponivel,producao_leite,2025,buraco_real,RJ,Mesquita
+3303203,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,producao_leite,2025,buraco_real,RJ,São João de Meriti
+3500600,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Águas de São Pedro
+3501608,...,nao_disponivel,producao_leite,2025,buraco_real,SP,Americana
+3502754,...,nao_disponivel,producao_leite,2025,buraco_real,SP,Araçariguama
+3505708,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Itapevi
+3523305,...,nao_disponivel,producao_leite,2025,buraco_real,SP,Itariri
+3525003,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Juquitiba
+3531100,...,nao_disponivel,producao_leite,2025,buraco_real,SP,Mongaguá
+3534401,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Poá
+3541000,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,producao_leite,2025,sem_dado_no_ano,SP,Vargem Grande Paulista
+3548807,,ausente,producao_leite,2025,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,PA,Mojuí dos Campos
+2919926,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Caieiras
+3510500,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Carapicuíba
+3512803,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Osasco
+3536505,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,efetivo_bovino,2010,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,efetivo_bovino,2010,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2010,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2010,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2010,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,PA,Mojuí dos Campos
+2919926,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Caieiras
+3509502,...,nao_disponivel,efetivo_bovino,2011,buraco_real,SP,Campinas
+3510609,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Carapicuíba
+3512803,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Cosmópolis
+3513009,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Osasco
+3536505,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Paulínia
+3539103,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2011,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,efetivo_bovino,2011,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2011,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2011,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2011,ausente_da_tabela,SP,São Caetano do Sul
+1504752,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,PA,Mojuí dos Campos
+2919926,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,BA,Madre de Deus
+3300456,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,RJ,Belford Roxo
+3303203,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,RJ,Nilópolis
+3304110,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,RJ,Porto Real
+3305109,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Caieiras
+3510609,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Guarujá
+3520426,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2012,sem_dado_no_ano,SP,Vargem Grande Paulista
+4212650,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,SC,Pescaria Brava
+4220000,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,SC,Balneário Rincão
+4314548,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,RS,Pinto Bandeira
+5006275,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,MS,Paraíso das Águas
+5101837,...,nao_disponivel,efetivo_bovino,2012,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2012,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2012,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2012,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Cajati
+3510609,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Guarujá
+3520400,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Ilha Comprida
+3521200,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Iporanga
+3522208,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SP,Vargem Grande Paulista
+4220000,...,nao_disponivel,efetivo_bovino,2013,sem_dado_no_ano,SC,Balneário Rincão
+5101837,...,nao_disponivel,efetivo_bovino,2013,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2013,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2013,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2013,ausente_da_tabela,SP,São Caetano do Sul
+2605459,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,PE,Fernando de Noronha
+3302858,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Cajamar
+3509254,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Cajati
+3510500,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Caraguatatuba
+3510609,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,São Lourenço da Serra
+3550704,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,São Sebastião
+3551009,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,efetivo_bovino,2014,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2014,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2014,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2014,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2014,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Caieiras
+3509205,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Cajamar
+3510609,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Praia Grande
+3547304,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Santana de Parnaíba
+3547809,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,efetivo_bovino,2015,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2015,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2015,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2015,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2015,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Bertioga
+3509007,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Caieiras
+3510609,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Embu-Guaçu
+3516309,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Francisco Morato
+3516408,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Franco da Rocha
+3518701,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Hortolândia
+3520400,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Ilhabela
+3520426,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Juquitiba
+3528502,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Mairiporã
+3534401,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Taboão da Serra
+3555406,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Ubatuba
+3556453,...,nao_disponivel,efetivo_bovino,2016,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2016,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2016,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2016,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2016,ausente_da_tabela,SP,São Caetano do Sul
+3302858,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2017,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2017,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2017,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2017,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2017,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2018,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2018,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2018,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2018,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2018,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2019,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2019,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2019,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2019,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2019,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2020,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2020,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2020,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2020,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2020,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,BA,Madre de Deus
+3302858,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,RJ,Mesquita
+3303203,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2021,buraco_real,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2021,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2021,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2021,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2021,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2021,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2022,buraco_real,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2022,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2022,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2022,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2022,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2022,ausente_da_tabela,SP,São Caetano do Sul
+2503209,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,PB,Cabedelo
+2919926,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,RJ,Nilópolis
+3305109,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,RJ,São João de Meriti
+3505708,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Guarujá
+3519071,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2023,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2023,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2023,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2023,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2023,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,RJ,Nilópolis
+3505708,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,efetivo_bovino,2024,buraco_real,SP,Guarulhos
+3519071,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3541000,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2024,sem_dado_no_ano,SP,Vargem Grande Paulista
+5101837,...,nao_disponivel,efetivo_bovino,2024,municipio_nao_existia,MT,Boa Esperança do Norte
+3300258,,ausente,efetivo_bovino,2024,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2024,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2024,ausente_da_tabela,SP,São Caetano do Sul
+2919926,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,BA,Madre de Deus
+3303203,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,RJ,Nilópolis
+3505708,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Barueri
+3506359,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Bertioga
+3510609,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Carapicuíba
+3513009,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Cotia
+3513504,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Cubatão
+3513801,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Diadema
+3515004,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Embu das Artes
+3515103,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Embu-Guaçu
+3518701,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Guarujá
+3518800,...,nao_disponivel,efetivo_bovino,2025,buraco_real,SP,Guarulhos
+3519071,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Hortolândia
+3520426,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Ilha Comprida
+3522208,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Itapecerica da Serra
+3522505,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Itapevi
+3525003,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Jandira
+3526209,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Juquitiba
+3534401,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Osasco
+3539103,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Pirapora do Bom Jesus
+3539806,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Poá
+3541000,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Praia Grande
+3547809,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Santo André
+3548500,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Santos
+3548708,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,São Bernardo do Campo
+3549953,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,São Lourenço da Serra
+3551009,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,São Vicente
+3552809,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Taboão da Serra
+3556453,...,nao_disponivel,efetivo_bovino,2025,sem_dado_no_ano,SP,Vargem Grande Paulista
+3300258,,ausente,efetivo_bovino,2025,ausente_da_tabela,RJ,Arraial do Cabo
+3500600,,ausente,efetivo_bovino,2025,ausente_da_tabela,SP,Águas de São Pedro
+3548807,,ausente,efetivo_bovino,2025,ausente_da_tabela,SP,São Caetano do Sul
