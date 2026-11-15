@@ -1,4 +1,244 @@
 {
+ "data/raw/complementares/area/2010.csv": {
+  "fonte": "IBGE/SIDRA tabela 1301",
+  "url": "https://apisidra.ibge.gov.br/values/t/1301/n6/all/v/615/p/2010",
+  "coletado_em": "2026-11-15T19:14:10+00:00",
+  "linhas": 5565,
+  "sha256": "26248f27a5adc5203afa2ac026767c1363802a77c8d1a46af38eabfda7fd0d16",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2010.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2010",
+  "coletado_em": "2026-11-15T19:14:12+00:00",
+  "linhas": 16710,
+  "sha256": "975cfebb9ac24bf9f76c296471d2952da35d49abdd87b76adf8fd08696d83330",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2011.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2011",
+  "coletado_em": "2026-11-15T19:14:14+00:00",
+  "linhas": 16710,
+  "sha256": "d94ef7457b7771184f2a74d8cf9d8259560308b0b4108f1ddca91b16b449187e",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2012.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2012",
+  "coletado_em": "2026-11-15T19:14:15+00:00",
+  "linhas": 16710,
+  "sha256": "180c8c0583c673cff59f9f5672990325b01ae48fe362dd279874f2feeb1e00db",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2013.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2013",
+  "coletado_em": "2026-11-15T19:14:17+00:00",
+  "linhas": 16710,
+  "sha256": "ff81316eb01c4192c13a7f0edd3284a744faabf6eef0b05ae3244d64797e8866",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2014.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2014",
+  "coletado_em": "2026-11-15T19:14:18+00:00",
+  "linhas": 16710,
+  "sha256": "8a39d0c05e442006914ef54445b6afb4e5a4d5c242e03136139b26b7ef04e376",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2015.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2015",
+  "coletado_em": "2026-11-15T19:14:19+00:00",
+  "linhas": 16710,
+  "sha256": "b2627d70c79b87af83a8aee6115addbb99cea5dc0fc9271fe3fa7c4c10f1aa23",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2016.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2016",
+  "coletado_em": "2026-11-15T19:14:20+00:00",
+  "linhas": 16710,
+  "sha256": "39ccd98d3adeea4f9e5e5dbed9098fa6ecb3f3b144ae063a9b9fc4c0803e1a24",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2017.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2017",
+  "coletado_em": "2026-11-15T19:14:21+00:00",
+  "linhas": 16710,
+  "sha256": "287f5cd6048815206a3906456050db4a2a20db4357089e6a4c1cbfe5f2637c3e",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2018.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2018",
+  "coletado_em": "2026-11-15T19:14:22+00:00",
+  "linhas": 16710,
+  "sha256": "eb0ea40f04cad2236331828f365f1abc4f3edf107058680a5a69ef8b90ddd284",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2019.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2019",
+  "coletado_em": "2026-11-15T19:14:24+00:00",
+  "linhas": 16710,
+  "sha256": "07b57278ecdfd41d9aa305fb5aa8df9f5951a2fda2128c132d67692d37407a9e",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2020.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2020",
+  "coletado_em": "2026-11-15T19:14:25+00:00",
+  "linhas": 16710,
+  "sha256": "1b44ff5e35b9e1cbbc1642b6498be0a2170eee30f3540542c0efb1db9f05c74c",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2021.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2021",
+  "coletado_em": "2026-11-15T19:14:26+00:00",
+  "linhas": 16710,
+  "sha256": "cedaf2aa42793ad0770e807106d0b6b866381f4353eaebf8acad0f27fea1acbc",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2022.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2022",
+  "coletado_em": "2026-11-15T19:14:27+00:00",
+  "linhas": 16710,
+  "sha256": "4d40ccb7c9aa34d0d2cf9636a7d0ad7f12e89041d82f03fe4efc9bcc18220216",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/pib/2023.csv": {
+  "fonte": "IBGE/SIDRA tabela 5938",
+  "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37,498,513/p/2023",
+  "coletado_em": "2026-11-15T19:14:29+00:00",
+  "linhas": 16710,
+  "sha256": "83ae68f1f3e7a9f7fc9b1785f2a51a514a1bb7755d9334edb60933a590c42d25",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_censo_2010/2010.csv": {
+  "fonte": "IBGE/SIDRA tabela 1378",
+  "url": "https://apisidra.ibge.gov.br/values/t/1378/n6/all/v/93/p/2010/c1/0/c2/0/c287/0/c455/0",
+  "coletado_em": "2026-11-15T19:14:09+00:00",
+  "linhas": 5565,
+  "sha256": "d62e6ae6fee5af25a80838a23a3f5db2cab75dd78debf781292768846cdf7b94",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_censo_2022/2022.csv": {
+  "fonte": "IBGE/SIDRA tabela 4709",
+  "url": "https://apisidra.ibge.gov.br/values/t/4709/n6/all/v/93/p/2022",
+  "coletado_em": "2026-11-15T19:14:10+00:00",
+  "linhas": 5570,
+  "sha256": "890b3b211aeb3122b801c1922b429b252e1ecfad3dfeb9563c2354de86ce6a9b",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2011.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2011",
+  "coletado_em": "2026-11-15T19:13:48+00:00",
+  "linhas": 5571,
+  "sha256": "372aaee783eda3f8a694a3d919b9c858d6ebc5fa58d3379de2f170b462cc392c",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2012.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2012",
+  "coletado_em": "2026-11-15T19:13:48+00:00",
+  "linhas": 5571,
+  "sha256": "d05d1e11cc2754a0b9bea671699119a7243a90ea7d9ad3d83b31acb78fba042d",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2013.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2013",
+  "coletado_em": "2026-11-15T19:13:49+00:00",
+  "linhas": 5571,
+  "sha256": "e089b74741288ae419667d8708c4fd645421f32bd3649358c1f6b9bf26505435",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2014.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2014",
+  "coletado_em": "2026-11-15T19:13:49+00:00",
+  "linhas": 5571,
+  "sha256": "0e0ff1f6487e6f6b3fdd139e6d4564bf9e1780c1d6cb81eb5e8de98f3df62848",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2015.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2015",
+  "coletado_em": "2026-11-15T19:13:50+00:00",
+  "linhas": 5571,
+  "sha256": "cca7ad292f960630422736c20de5aecf36085dbc85779493c694733c0ec7bdc6",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2016.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2016",
+  "coletado_em": "2026-11-15T19:13:50+00:00",
+  "linhas": 5571,
+  "sha256": "a073bb4ac421f57cde007b9d50a5cf421d6df376bb69374ea59694bfbbd6abe1",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2017.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2017",
+  "coletado_em": "2026-11-15T19:13:51+00:00",
+  "linhas": 5571,
+  "sha256": "10c7ac47a08e23e4ac3150f733857bfeec541fe6bdd853bfa30b3735f3676290",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2018.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2018",
+  "coletado_em": "2026-11-15T19:13:52+00:00",
+  "linhas": 5571,
+  "sha256": "4d76bcb4234fbef209df75e1d4e940165d22aa31d55fcc94db6e4e86fac3a377",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2019.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2019",
+  "coletado_em": "2026-11-15T19:13:53+00:00",
+  "linhas": 5571,
+  "sha256": "e0a858eae19593429dfe9b27650e2d0c8c0fed0eebae7263109dc7dbed23cb3e",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2020.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2020",
+  "coletado_em": "2026-11-15T19:13:54+00:00",
+  "linhas": 5571,
+  "sha256": "52ca2c48fe5f34cf5770a2bf11cfae33ebc70d3565a6e164dd19fe0cba79a9d4",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2021.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2021",
+  "coletado_em": "2026-11-15T19:13:54+00:00",
+  "linhas": 5571,
+  "sha256": "a7d85dc463fda90855e24e91a1713ed8e3faae2efdbf2d8522b20a5628be4cdd",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2024.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2024",
+  "coletado_em": "2026-11-15T19:13:55+00:00",
+  "linhas": 5571,
+  "sha256": "0b493f2c60582976fe4e190fc0ab1937ce0505ca25c61b113e00fc7d28b95e82",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
+ "data/raw/complementares/populacao_estimada/2025.csv": {
+  "fonte": "IBGE/SIDRA tabela 6579",
+  "url": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
+  "coletado_em": "2026-11-15T19:13:55+00:00",
+  "linhas": 5571,
+  "sha256": "977e337bf772abccf73356d3e25b026a1dcb2df8745f5e0e0fe41e1920751db1",
+  "obs": "valores '-', '..', '...' e 'X' são códigos do IBGE, mantidos como vieram"
+ },
  "data/raw/localidades/municipios.csv": {
   "fonte": "IBGE/API de Localidades",
   "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
