@@ -247,6 +247,14 @@
   "sha256": "4f685f71682900dc943a29022ce0c3f830f97670e65f84f90c950868fb15bddf",
   "obs": ""
  },
+ "data/raw/malha/municipios_intermediaria.geojson": {
+  "fonte": "IBGE/API de Malhas v3",
+  "url": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?intrarregiao=municipio&formato=application/vnd.geo+json&qualidade=intermediaria",
+  "coletado_em": "2026-11-15T19:16:41+00:00",
+  "linhas": 5570,
+  "sha256": "89155269de5537604725eaae2af5ba706291c10de26d6d7aa03b5de65f0bbedb",
+  "obs": "malha municipal, qualidade intermediaria; código do município em properties.codarea"
+ },
  "data/raw/ppm/efetivo_bovino/2010.csv": {
   "fonte": "IBGE/PPM tabela 3939",
   "url": "https://apisidra.ibge.gov.br/values/t/3939/n6/all/v/105/p/2010/c79/2670",
