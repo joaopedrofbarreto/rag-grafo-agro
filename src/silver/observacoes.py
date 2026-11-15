@@ -74,7 +74,9 @@ def ler_seeg(ref):
     m.loc[m["ano"] > seeg["ano"].max(), "status"] = "nao_publicado"  # SEEG vai até 2024
 
     return pd.DataFrame({
-        "cod": m["cod"], "indicador": "ch4_enterico_leite", "ano": m["ano"],
+        "cod": m["cod"],
+        "indicador": "emissao_enterica_leite",  # mesmo código do docs/esquema_grafo.md
+        "ano": m["ano"],
         "fonte": FONTE_SEEG, "unidade": "t CH4", "status": m["status"],
         "valor_bruto": m["ch4_t"].astype(str).where(m["ch4_t"].notna()),
         "arquivo": ("data/raw/seeg/" + m["uf"] + "/gases.csv").where(m["uf"].notna()),
