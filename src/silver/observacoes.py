@@ -15,6 +15,8 @@ from src.qualidade.buracos import carregar_municipios, classificar, medir
 from src.qualidade.diagnostico_buracos import carregar_instalacoes, classificar_buracos
 
 SAIDA = RAIZ / "data" / "silver" / "observacoes.csv"
+SEEG = RAIZ / "data" / "silver" / "seeg_enterica_leite.csv"
+FONTE_SEEG = "SEEG 13 - Observatório do Clima"
 ANOS_PPM = list(range(2010, 2026))
 ANOS_PIB = list(range(2010, 2024))
 ANOS_ESTIMATIVA = [a for a in ANOS_PPM if a not in (2010, 2022)]  # inclui 2023, que não foi publicado
@@ -61,10 +63,27 @@ def ler_fonte(indicador, pasta, variavel, fonte, anos, ref):
     return pd.concat(partes, ignore_index=True)
 
 
+def ler_seeg(ref):
+    """Grade do CH4 entérico do gado de leite (SEEG), já casado com o IBGE no passo 4."""
+    seeg = pd.read_csv(SEEG, dtype={"cod": str})
+    grade = ref[["cod"]].merge(pd.DataFrame({"ano": ANOS_PPM}), how="cross")
+    m = grade.merge(seeg[["cod", "ano", "ch4_t", "uf"]], on=["cod", "ano"], how="left")
+
+    m["status"] = "valor"
+    m.loc[m["ch4_t"].isna(), "status"] = "ausente"
+    m.loc[m["ano"] > seeg["ano"].max(), "status"] = "nao_publicado"  # SEEG vai até 2024
+
+    return pd.DataFrame({
+        "cod": m["cod"], "indicador": "ch4_enterico_leite", "ano": m["ano"],
+        "fonte": FONTE_SEEG, "unidade": "t CH4", "status": m["status"],
+        "valor_bruto": m["ch4_t"].astype(str).where(m["ch4_t"].notna()),
+        "arquivo": ("data/raw/seeg/" + m["uf"] + "/gases.csv").where(m["uf"].notna()),
+    })
+
 def montar() -> tuple[pd.DataFrame, int]:
     ref = carregar_municipios()
-    obs = pd.concat([ler_fonte(*f, ref) for f in FONTES], ignore_index=True)
-    esperado = len(ref) * sum(len(f[4]) for f in FONTES)
+    obs = pd.concat([*(ler_fonte(*f, ref) for f in FONTES), ler_seeg(ref)], ignore_index=True)
+    esperado = len(ref) * (sum(len(f[4]) for f in FONTES) + len(ANOS_PPM))
 
     # uma unidade por indicador (avisa se alguma fonte vier com unidade diferente)
     unidades = obs.dropna(subset=["unidade"]).groupby("indicador")["unidade"].unique()
