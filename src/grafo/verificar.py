@@ -1,7 +1,7 @@
 """Semana 3, passo 6: testes de completude do grafo e relatório de cobertura.
 
 Cada teste é uma consulta que procura um tipo de problema e deve devolver zero.
-Gera docs/relatorio_cobertura.md (entrega da semana 3).
+Gera docs/relatorio_cobertura.md.
 
 Uso: python -m src.grafo.verificar
 """
@@ -32,9 +32,10 @@ TESTES = [
         MATCH (o:Observacao)
         WHERE (o.status = 'ok') <> (o.valor IS NOT NULL)
         RETURN count(o) AS n"""),
-    ("Observação com valor sem arquivo de origem", """
+    # teste 3 (alterado na semana 4): a origem pode ser um arquivo (medido) ou um cálculo (derivado)
+    ("Observação com valor sem origem (arquivo ou cálculo)", """
         MATCH (o:Observacao {status: 'ok'})
-        WHERE NOT (o)-[:VEM_DE]->(:Arquivo)
+        WHERE NOT (o)-[:VEM_DE]->(:Arquivo) AND NOT (o)-[:CALCULADA_DE]->(:Observacao)
         RETURN count(o) AS n"""),
     ("Indicador × ano sem todos os municípios", """
         MATCH (m:Municipio) WITH count(m) AS total
@@ -132,7 +133,7 @@ def main():
 
     passou = (testes["problemas"] == 0).all()
     RELATORIO.write_text("\n\n".join([
-        "# Relatório de cobertura do grafo base",
+        "# Relatório de cobertura do grafo",
         f"Gerado em {date.today():%d/%m/%Y} por `src/grafo/verificar.py`, consultando o Neo4j.",
         "## Tamanho do grafo",
         tabela_md(nos), tabela_md(arestas),
