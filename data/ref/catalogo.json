@@ -1,0 +1,124 @@
+{
+  "indicadores": {
+    "vacas_ordenhadas": {
+      "definicao": "Número de vacas ordenhadas no município durante o ano de referência.",
+      "metodologia": "Pesquisa da Pecuária Municipal (PPM/IBGE): levantamento anual com informações de órgãos públicos, entidades do setor e informantes locais; não é contagem animal a animal.",
+      "periodicidade": "anual",
+      "limitacoes": "Estimativa municipal; há casos pontuais de inconsistência com a produção de leite (produtividade impossível).",
+      "confiabilidade": "alta",
+      "sinonimos": ["vacas ordenhadas", "vacas em lactação", "vacas de leite", "rebanho ordenhado", "número de vacas"]
+    },
+    "producao_leite": {
+      "definicao": "Quantidade de leite de vaca produzida no município no ano de referência.",
+      "metodologia": "Pesquisa da Pecuária Municipal (PPM/IBGE), tabela 74, produto leite; o IBGE revisa o ano anterior na divulgação seguinte.",
+      "periodicidade": "anual",
+      "limitacoes": "Números de comunicados antigos podem diferir da série atual por revisão (ex.: 2023: 35,4 bi L no comunicado, 35,25 bi L na série revisada).",
+      "confiabilidade": "alta",
+      "sinonimos": ["produção de leite", "leite produzido", "litros de leite", "volume de leite", "leite"]
+    },
+    "efetivo_bovino": {
+      "definicao": "Rebanho bovino existente no município em 31 de dezembro do ano de referência, incluindo gado de corte e de leite.",
+      "metodologia": "Pesquisa da Pecuária Municipal (PPM/IBGE), tabela 3939, categoria bovino.",
+      "periodicidade": "anual",
+      "limitacoes": "Não separa gado de corte e de leite.",
+      "confiabilidade": "alta",
+      "sinonimos": ["efetivo bovino", "rebanho bovino", "gado", "cabeças de gado", "bovinos", "rebanho"]
+    },
+    "emissao_enterica_leite": {
+      "definicao": "Metano (CH4) emitido pela fermentação entérica (digestão) do gado de leite, em toneladas de CH4, somando os biomas do município.",
+      "metodologia": "Estimativa do SEEG 13 (Observatório do Clima), que aplica fatores de emissão ao rebanho estimado; não é medição direta.",
+      "periodicidade": "anual",
+      "limitacoes": "O rebanho leiteiro do SEEG pode divergir da PPM: há municípios com emissão e leite zero na PPM, e municípios de leite tecnificado com emissão baixa demais para a produção.",
+      "confiabilidade": "média",
+      "sinonimos": ["emissão de metano", "metano entérico", "CH4", "emissão do gado de leite", "fermentação entérica"]
+    },
+    "populacao": {
+      "definicao": "População residente do município.",
+      "metodologia": "Censo Demográfico em 2010 e 2022; estimativas do IBGE (referência 1º de julho) nos demais anos.",
+      "periodicidade": "anual",
+      "limitacoes": "O IBGE não publicou estimativa para 2023.",
+      "confiabilidade": "alta",
+      "sinonimos": ["população", "habitantes", "moradores", "número de pessoas"]
+    },
+    "area": {
+      "definicao": "Área territorial do município.",
+      "metodologia": "Tabela 1301 do IBGE (referência 2010).",
+      "periodicidade": "única (2010)",
+      "limitacoes": "Só existe a referência de 2010; municípios criados depois não têm área.",
+      "confiabilidade": "alta",
+      "sinonimos": ["área", "área territorial", "tamanho do município", "extensão"]
+    },
+    "pib": {
+      "definicao": "Produto interno bruto do município a preços correntes.",
+      "metodologia": "PIB dos Municípios (IBGE), tabela 5938, referência 2010.",
+      "periodicidade": "anual",
+      "limitacoes": "Publicado com cerca de dois anos de atraso (último ano: 2023); valores correntes, sem correção pela inflação.",
+      "confiabilidade": "alta",
+      "sinonimos": ["PIB", "produto interno bruto", "economia do município", "riqueza gerada"]
+    },
+    "vab_total": {
+      "definicao": "Valor adicionado bruto a preços correntes, todas as atividades econômicas.",
+      "metodologia": "PIB dos Municípios (IBGE), tabela 5938.",
+      "periodicidade": "anual",
+      "limitacoes": "2022 e 2023 não disponíveis na tabela 5938; valores correntes.",
+      "confiabilidade": "alta",
+      "sinonimos": ["valor adicionado", "VAB", "valor adicionado total"]
+    },
+    "vab_agropecuaria": {
+      "definicao": "Valor adicionado bruto a preços correntes da agropecuária (agricultura, pecuária, produção florestal, pesca e aquicultura).",
+      "metodologia": "PIB dos Municípios (IBGE), tabela 5938.",
+      "periodicidade": "anual",
+      "limitacoes": "2022 e 2023 não disponíveis na tabela 5938; não separa a pecuária leiteira.",
+      "confiabilidade": "alta",
+      "sinonimos": ["VAB da agropecuária", "valor da agropecuária", "peso do agro", "economia agropecuária"]
+    },
+    "produtividade_leite": {
+      "definicao": "Litros de leite por vaca ordenhada por ano.",
+      "metodologia": "Derivado no projeto: produção de leite × 1000 / vacas ordenhadas, só quando as duas entradas têm valor.",
+      "periodicidade": "anual",
+      "limitacoes": "Herda as inconsistências da PPM; valores acima de 13.000 L/vaca/ano são marcados como atípicos.",
+      "confiabilidade": "alta",
+      "sinonimos": ["produtividade", "litros por vaca", "produtividade do rebanho", "produção por vaca"]
+    },
+    "emissao_por_litro": {
+      "definicao": "Gramas de metano entérico do gado de leite por litro de leite produzido.",
+      "metodologia": "Derivado no projeto: emissão entérica do gado de leite (SEEG) × 1000 / produção de leite (PPM).",
+      "periodicidade": "anual",
+      "limitacoes": "Combina duas fontes com rebanhos definidos de formas diferentes; pouco confiável nos extremos (ex.: 2,5 a 3,5 g/L em municípios de leite tecnificado).",
+      "confiabilidade": "baixa nos extremos",
+      "sinonimos": ["emissão por litro", "intensidade de emissão", "metano por litro", "pegada de carbono do leite"]
+    }
+  },
+  "metricas": [
+    {"codigo": "total_regional", "nome": "Total regional", "onde": "nó ObservacaoRegional (valor, cobertura)",
+     "metodo": "Soma das observações municipais com valor, por região imediata, intermediária, UF e Brasil; a cobertura é a fração dos municípios existentes com dado.",
+     "interpretacao": "Cobertura abaixo de 1 significa total parcial.", "referencia": "projeto", "indicadores": "medidos"},
+    {"codigo": "participacao", "nome": "Participação na região", "onde": "Observacao.part_imediata, part_intermediaria, part_uf, part_brasil",
+     "metodo": "Valor do município / total da região no mesmo indicador e ano.",
+     "interpretacao": "Fração de 0 a 1; mede o peso da ligação do município com cada região.", "referencia": "projeto", "indicadores": "medidos"},
+    {"codigo": "ranking", "nome": "Ranking e percentil", "onde": "Observacao.rank_*, total_*, percentil_uf, percentil_brasil",
+     "metodo": "Posição por valor decrescente (1 = maior valor) na região imediata, UF e Brasil, sem valores atípicos; percentil = % dos municípios com valor menor ou igual.",
+     "interpretacao": "Para emissão, 1º é o que mais emite.", "referencia": "projeto", "indicadores": "todos"},
+    {"codigo": "variacao_tendencia", "nome": "Variação anual e tendência de 5 anos", "onde": "Observacao.variacao_anual, tendencia_5a, tendencia_classe",
+     "metodo": "Variação = valor / valor do ano anterior - 1; tendência = (valor / valor de 5 anos antes)^(1/5) - 1.",
+     "interpretacao": "Tendência acima de +1% ao ano = crescente, abaixo de -1% = decrescente, senão estável.", "referencia": "projeto", "indicadores": "todos"},
+    {"codigo": "atipico", "nome": "Valor atípico", "onde": "Observacao.atipico, motivo_atipico",
+     "metodo": "Cerca de Tukey (3 x IQR) em escala log; produtividade acima de 13.000 L/vaca/ano; emissão por litro de município e ano com produtividade atípica.",
+     "interpretacao": "O valor é mantido como publicado, mas deve ser citado com ressalva.", "referencia": "Tukey (1977); Agriculture and Agri-Food Canada (2024)", "indicadores": "derivados"},
+    {"codigo": "fronteira", "nome": "Vizinhança", "onde": "aresta FAZ_FRONTEIRA (fronteira_km)",
+     "metodo": "Malha municipal do IBGE (qualidade intermediária); vizinhos dividem pelo menos 200 m de fronteira, com tolerância de 50 m.",
+     "interpretacao": "Boa Esperança do Norte (MT) não está na malha e não tem vizinhos.", "referencia": "IBGE, API de Malhas v3", "indicadores": "nenhum"},
+    {"codigo": "hotspot", "nome": "Hotspot de produção de leite", "onde": "Observacao.hotspot_z, hotspot (leite, anos 2010, 2015, 2020, 2025)",
+     "metodo": "Getis-Ord Gi* com vizinhança binária incluindo o próprio município; hotspot se z > 1,96.",
+     "interpretacao": "z alto = o município e seus vizinhos produzem, juntos, muito mais que a média do país.", "referencia": "Ord e Getis (1995)", "indicadores": "producao_leite"},
+    {"codigo": "bacia_leiteira", "nome": "Bacia leiteira", "onde": "nó BaciaLeiteira, aresta PERTENCE_A_BACIA",
+     "metodo": "Louvain ponderado na rede de hotspots vizinhos; peso = raiz(leite_a x leite_b); grupos com 3 ou mais municípios.",
+     "interpretacao": "Concentração contígua de produção de leite; município fora de bacia não é concentração significativa.", "referencia": "Blondel et al. (2008)", "indicadores": "producao_leite"},
+    {"codigo": "hub", "nome": "Hub da bacia", "onde": "aresta TEM_HUB; PERTENCE_A_BACIA.pagerank, rank_na_bacia",
+     "metodo": "Maior PageRank ponderado dentro da bacia.",
+     "interpretacao": "Município mais central da bacia: grande produtor ligado a vizinhos que também produzem muito.", "referencia": "Page et al. (1999)", "indicadores": "producao_leite"},
+    {"codigo": "similaridade", "nome": "Similaridade de perfil", "onde": "aresta SEMELHANTE_A (similaridade, rank); Municipio.perfil_*",
+     "metodo": "KNN (k = 5, distância euclidiana) sobre 6 características padronizadas: escala, produtividade, emissão por litro, especialização, crescimento e peso do agro.",
+     "interpretacao": "Municípios parecidos no perfil leiteiro e econômico, independentemente da distância.", "referencia": "projeto", "indicadores": "nenhum"}
+  ]
+}
