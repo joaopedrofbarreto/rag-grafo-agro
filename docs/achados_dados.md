@@ -104,3 +104,12 @@ que foi observado, onde, e o que precisa ser feito com ele.
 - **Ação:** usar "Gado de leite" como indicador próprio no grafo (semana 2);
   somar os biomas para o total do município.
 - **Relatório completo:** `docs/relatorio_seeg_fermentacao_enterica.txt`.
+
+## Achados da semana 4: grafo enriquecido (25/11/2026)
+
+10. **Valores impossíveis na PPM.** Produtividades de até 33.333 L/vaca/ano (Jumirim, 2025), acima da maior média nacional do mundo (Israel, 12.634 kg/vaca em 2023). Mantidos como publicados, marcados como atípicos (35 de produtividade, 58 de emissão por litro).
+11. **SEEG × PPM.** Em 321 casos o SEEG estima emissão do gado de leite onde a PPM registra leite zero; em municípios de leite tecnificado a emissão por litro fica baixa demais (Castro 3,5 g/L, Carambeí 2,5 g/L, contra cerca de 27 g/L em Juiz de Fora). O rebanho leiteiro é definido de forma diferente nas duas fontes.
+12. **Série revisada.** A soma dos municípios bate com o total Brasil do SIDRA (2023: 35,25 bi L), que difere do comunicado da PPM 2023 (35,4 bi L) por revisão posterior. O gabarito usa a série atual.
+13. **A produção de leite está se concentrando.** Os hotspots caíram de 713 municípios (2010) para 585 (2025) com a mesma fatia do leite (~47%); bacias pequenas da Zona da Mata (Leopoldina, Valença) existiam em 2010 e desaparecem depois.
+14. **Bacias leiteiras.** O Louvain sobre a rede inteira gerou macrorregiões, não bacias, e foi descartado. O método adotado (hotspots Gi* + Louvain na rede de hotspots + PageRank) encontra 25 a 28 bacias por ano; os 50 maiores produtores de 2025 estão todas dentro delas, e o hub é o mesmo com peso por leite ou por vacas em 23 de 25 bacias.
+15. **Nome errado na API do IBGE.** A região intermediária de Juiz de Fora vem como "Juíz de Fora"; reforça a identificação por código.

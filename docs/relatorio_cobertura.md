@@ -1,6 +1,6 @@
-# Relatório de cobertura do grafo base
+# Relatório de cobertura do grafo
 
-Gerado em 15/11/2026 por `src/grafo/verificar.py`, consultando o Neo4j.
+Gerado em 25/11/2026 por `src/grafo/verificar.py`, consultando o Neo4j.
 
 ## Tamanho do grafo
 
@@ -15,17 +15,23 @@ Gerado em 15/11/2026 por `src/grafo/verificar.py`, consultando o Neo4j.
 | Formula | 2 |
 | Fonte | 9 |
 | Arquivo | 105 |
-| Observacao | 685233 |
+| Observacao | 863505 |
 
 | aresta | n |
 |---|---|
+| APLICADA_A | 45 |
+| CALCULADA_DE | 356544 |
 | CALCULADO_POR | 2 |
 | DA_FONTE | 105 |
-| DO_INDICADOR | 685233 |
-| NO_ANO | 685233 |
-| NO_TERRITORIO | 685233 |
-| PERTENCE_A | 6214 |
+| DO_INDICADOR | 967510 |
+| FAZ_FRONTEIRA | 15998 |
+| NO_ANO | 967510 |
+| NO_TERRITORIO | 967510 |
+| PERTENCE_A | 6241 |
+| PERTENCE_A_BACIA | 2629 |
 | PUBLICADO_POR | 11 |
+| SEMELHANTE_A | 27320 |
+| TEM_HUB | 106 |
 | USA | 4 |
 | VEM_DE | 674076 |
 
@@ -37,7 +43,7 @@ Cada teste procura um tipo de problema; zero significa que o grafo passou.
 |---|---|---|
 | Observação sem exatamente 1 município, 1 ano e 1 indicador | 0 | passou |
 | Status ok sem valor, ou valor sem status ok | 0 | passou |
-| Observação com valor sem arquivo de origem | 0 | passou |
+| Observação com valor sem origem (arquivo ou cálculo) | 0 | passou |
 | Indicador × ano sem todos os municípios | 0 | passou |
 | Município que não chega a uma UF pela hierarquia | 0 | passou |
 | Arquivo sem fonte | 0 | passou |
@@ -47,17 +53,19 @@ Cada teste procura um tipo de problema; zero significa que o grafo passou.
 
 Toda combinação município × ano × indicador tem uma observação. Quando falta o dado, a observação existe sem valor e o `status` diz por quê.
 
-| indicador | unidade | de | ate | total | ausente | municipio_nao_existia | nao_disponivel | nao_publicado | ok | % ok |
-|---|---|---|---|---|---|---|---|---|---|---|
-| area | km² | 2010 | 2010 | 5571 | 0 | 6 | 0 | 0 | 5565 | 99.89 |
-| efetivo_bovino | cabeças | 2010 | 2025 | 89136 | 48 | 30 | 516 | 0 | 88542 | 99.33 |
-| emissao_enterica_leite | t CH4 | 2010 | 2025 | 89136 | 0 | 30 | 0 | 5571 | 83535 | 93.72 |
-| pib | mil reais | 2010 | 2023 | 77994 | 0 | 29 | 0 | 0 | 77965 | 99.96 |
-| populacao | pessoas | 2010 | 2025 | 89136 | 0 | 30 | 0 | 5570 | 83536 | 93.72 |
-| producao_leite | mil litros | 2010 | 2025 | 89136 | 16 | 30 | 663 | 0 | 88427 | 99.2 |
-| vab_agropecuaria | mil reais | 2010 | 2023 | 77994 | 0 | 29 | 11140 | 0 | 66825 | 85.68 |
-| vab_total | mil reais | 2010 | 2023 | 77994 | 0 | 29 | 11140 | 0 | 66825 | 85.68 |
-| vacas_ordenhadas | cabeças | 2010 | 2025 | 89136 | 16 | 30 | 1033 | 0 | 88057 | 98.79 |
+| indicador | unidade | de | ate | total | ausente | entrada_indisponivel | municipio_nao_existia | nao_disponivel | nao_publicado | nao_se_aplica | ok | % ok |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| area | km² | 2010 | 2010 | 5571 | 0 | 0 | 6 | 0 | 0 | 0 | 5565 | 99.89 |
+| efetivo_bovino | cabeças | 2010 | 2025 | 89136 | 48 | 0 | 30 | 516 | 0 | 0 | 88542 | 99.33 |
+| emissao_enterica_leite | t CH4 | 2010 | 2025 | 89136 | 0 | 0 | 30 | 0 | 5571 | 0 | 83535 | 93.72 |
+| emissao_por_litro | g CH4 por litro | 2010 | 2025 | 89136 | 0 | 6211 | 30 | 0 | 0 | 335 | 82560 | 92.62 |
+| pib | mil reais | 2010 | 2023 | 77994 | 0 | 0 | 29 | 0 | 0 | 0 | 77965 | 99.96 |
+| populacao | pessoas | 2010 | 2025 | 89136 | 0 | 0 | 30 | 0 | 5570 | 0 | 83536 | 93.72 |
+| producao_leite | mil litros | 2010 | 2025 | 89136 | 16 | 0 | 30 | 663 | 0 | 0 | 88427 | 99.2 |
+| produtividade_leite | litros por vaca por ano | 2010 | 2025 | 89136 | 0 | 1049 | 30 | 0 | 0 | 0 | 88057 | 98.79 |
+| vab_agropecuaria | mil reais | 2010 | 2023 | 77994 | 0 | 0 | 29 | 11140 | 0 | 0 | 66825 | 85.68 |
+| vab_total | mil reais | 2010 | 2023 | 77994 | 0 | 0 | 29 | 11140 | 0 | 0 | 66825 | 85.68 |
+| vacas_ordenhadas | cabeças | 2010 | 2025 | 89136 | 16 | 0 | 30 | 1033 | 0 | 0 | 88057 | 98.79 |
 
 ## Exemplos: o que o grafo responde
 
