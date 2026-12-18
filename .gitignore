@@ -11,3 +11,9 @@ neo4j/
 # Dados brutos baixados: grandes e reproduzíveis pelos scripts
 data/raw/**
 !data/raw/manifesto.json
+
+# Dados limpos: grandes, ficam no Google Drive
+data/silver/
+
+# Materiais de entrega (relatório, slides)
+entrega/

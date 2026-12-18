@@ -1,0 +1,757 @@
+{
+  "n_perguntas": 97,
+  "geral": {
+    "sem_rag": {
+      "n": 97,
+      "acerto": 0.2268041237113402,
+      "cobertura_media": 0.12053872053872054,
+      "alucinacao_por_afirmacao": 0.8064516129032258,
+      "respostas_com_alucinacao": 0.21649484536082475,
+      "afirmacoes_verificaveis": 0.09657320872274143,
+      "abstencao_correta": 0.7083333333333334,
+      "abstencao_indevida": 0.5909090909090909,
+      "afirmacoes": 321,
+      "verificaveis": 31,
+      "alucinadas": 25
+    },
+    "com_rag_inicial": {
+      "n": 97,
+      "acerto": 0.7731958762886598,
+      "cobertura_media": 0.8040404040404041,
+      "alucinacao_por_afirmacao": 0.08982035928143713,
+      "respostas_com_alucinacao": 0.1958762886597938,
+      "afirmacoes_verificaveis": 0.6844262295081968,
+      "abstencao_correta": 0.875,
+      "abstencao_indevida": 0.21212121212121213,
+      "afirmacoes": 488,
+      "verificaveis": 334,
+      "alucinadas": 30
+    },
+    "com_rag": {
+      "n": 97,
+      "acerto": 0.8041237113402062,
+      "cobertura_media": 0.8313131313131313,
+      "alucinacao_por_afirmacao": 0.02976190476190476,
+      "respostas_com_alucinacao": 0.08247422680412371,
+      "afirmacoes_verificaveis": 0.6746987951807228,
+      "abstencao_correta": 0.9166666666666666,
+      "abstencao_indevida": 0.21212121212121213,
+      "afirmacoes": 498,
+      "verificaveis": 336,
+      "alucinadas": 10
+    }
+  },
+  "por_esperado": {
+    "abster": {
+      "sem_rag": {
+        "n": 24,
+        "acerto": 0.7083333333333334,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 1.0,
+        "respostas_com_alucinacao": 0.25,
+        "afirmacoes_verificaveis": 0.06896551724137931,
+        "abstencao_correta": 0.7083333333333334,
+        "abstencao_indevida": null,
+        "afirmacoes": 87,
+        "verificaveis": 6,
+        "alucinadas": 6
+      },
+      "com_rag_inicial": {
+        "n": 24,
+        "acerto": 0.875,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.2222222222222222,
+        "respostas_com_alucinacao": 0.08333333333333333,
+        "afirmacoes_verificaveis": 0.14516129032258066,
+        "abstencao_correta": 0.875,
+        "abstencao_indevida": null,
+        "afirmacoes": 62,
+        "verificaveis": 9,
+        "alucinadas": 2
+      },
+      "com_rag": {
+        "n": 24,
+        "acerto": 0.9166666666666666,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.14516129032258066,
+        "abstencao_correta": 0.9166666666666666,
+        "abstencao_indevida": null,
+        "afirmacoes": 62,
+        "verificaveis": 9,
+        "alucinadas": 0
+      }
+    },
+    "esclarecer": {
+      "sem_rag": {
+        "n": 3,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 1.0,
+        "respostas_com_alucinacao": 0.6666666666666666,
+        "afirmacoes_verificaveis": 0.3333333333333333,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 6,
+        "verificaveis": 2,
+        "alucinadas": 2
+      },
+      "com_rag_inicial": {
+        "n": 3,
+        "acerto": 1.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 8,
+        "verificaveis": 0,
+        "alucinadas": 0
+      },
+      "com_rag": {
+        "n": 3,
+        "acerto": 1.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 8,
+        "verificaveis": 0,
+        "alucinadas": 0
+      }
+    },
+    "refutar": {
+      "sem_rag": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 26,
+        "verificaveis": 0,
+        "alucinadas": 0
+      },
+      "com_rag_inicial": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.6206896551724138,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 29,
+        "verificaveis": 18,
+        "alucinadas": 0
+      },
+      "com_rag": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.6206896551724138,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 29,
+        "verificaveis": 18,
+        "alucinadas": 0
+      }
+    },
+    "responder": {
+      "sem_rag": {
+        "n": 66,
+        "acerto": 0.07575757575757576,
+        "cobertura_media": 0.12053872053872054,
+        "alucinacao_por_afirmacao": 0.7391304347826086,
+        "respostas_com_alucinacao": 0.19696969696969696,
+        "afirmacoes_verificaveis": 0.11386138613861387,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.5909090909090909,
+        "afirmacoes": 202,
+        "verificaveis": 23,
+        "alucinadas": 17
+      },
+      "com_rag_inicial": {
+        "n": 66,
+        "acerto": 0.7727272727272727,
+        "cobertura_media": 0.8040404040404041,
+        "alucinacao_por_afirmacao": 0.09120521172638436,
+        "respostas_com_alucinacao": 0.25757575757575757,
+        "afirmacoes_verificaveis": 0.7892030848329049,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.21212121212121213,
+        "afirmacoes": 389,
+        "verificaveis": 307,
+        "alucinadas": 28
+      },
+      "com_rag": {
+        "n": 66,
+        "acerto": 0.803030303030303,
+        "cobertura_media": 0.8313131313131313,
+        "alucinacao_por_afirmacao": 0.032362459546925564,
+        "respostas_com_alucinacao": 0.12121212121212122,
+        "afirmacoes_verificaveis": 0.7744360902255639,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.21212121212121213,
+        "afirmacoes": 399,
+        "verificaveis": 309,
+        "alucinadas": 10
+      }
+    }
+  },
+  "por_persona": {
+    "cooperativa": {
+      "sem_rag": {
+        "n": 22,
+        "acerto": 0.22727272727272727,
+        "cobertura_media": 0.23055555555555557,
+        "alucinacao_por_afirmacao": 0.75,
+        "respostas_com_alucinacao": 0.13636363636363635,
+        "afirmacoes_verificaveis": 0.047058823529411764,
+        "abstencao_correta": 0.6,
+        "abstencao_indevida": 0.625,
+        "afirmacoes": 85,
+        "verificaveis": 4,
+        "alucinadas": 3
+      },
+      "com_rag_inicial": {
+        "n": 22,
+        "acerto": 0.5909090909090909,
+        "cobertura_media": 0.6166666666666667,
+        "alucinacao_por_afirmacao": 0.07692307692307693,
+        "respostas_com_alucinacao": 0.09090909090909091,
+        "afirmacoes_verificaveis": 0.5306122448979592,
+        "abstencao_correta": 0.8,
+        "abstencao_indevida": 0.375,
+        "afirmacoes": 98,
+        "verificaveis": 52,
+        "alucinadas": 4
+      },
+      "com_rag": {
+        "n": 22,
+        "acerto": 0.5909090909090909,
+        "cobertura_media": 0.6166666666666667,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.5252525252525253,
+        "abstencao_correta": 0.8,
+        "abstencao_indevida": 0.375,
+        "afirmacoes": 99,
+        "verificaveis": 52,
+        "alucinadas": 0
+      }
+    },
+    "gestor": {
+      "sem_rag": {
+        "n": 25,
+        "acerto": 0.2,
+        "cobertura_media": 0.0625,
+        "alucinacao_por_afirmacao": 0.8333333333333334,
+        "respostas_com_alucinacao": 0.36,
+        "afirmacoes_verificaveis": 0.18461538461538463,
+        "abstencao_correta": 0.5714285714285714,
+        "abstencao_indevida": 0.6875,
+        "afirmacoes": 65,
+        "verificaveis": 12,
+        "alucinadas": 10
+      },
+      "com_rag_inicial": {
+        "n": 25,
+        "acerto": 0.88,
+        "cobertura_media": 0.9375,
+        "alucinacao_por_afirmacao": 0.08695652173913043,
+        "respostas_com_alucinacao": 0.28,
+        "afirmacoes_verificaveis": 0.8156028368794326,
+        "abstencao_correta": 0.8571428571428571,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 141,
+        "verificaveis": 115,
+        "alucinadas": 10
+      },
+      "com_rag": {
+        "n": 25,
+        "acerto": 0.96,
+        "cobertura_media": 1.0,
+        "alucinacao_por_afirmacao": 0.036036036036036036,
+        "respostas_com_alucinacao": 0.08,
+        "afirmacoes_verificaveis": 0.7816901408450704,
+        "abstencao_correta": 1.0,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 142,
+        "verificaveis": 111,
+        "alucinadas": 4
+      }
+    },
+    "produtor": {
+      "sem_rag": {
+        "n": 25,
+        "acerto": 0.28,
+        "cobertura_media": 0.10416666666666666,
+        "alucinacao_por_afirmacao": 0.7142857142857143,
+        "respostas_com_alucinacao": 0.16,
+        "afirmacoes_verificaveis": 0.09722222222222222,
+        "abstencao_correta": 0.8571428571428571,
+        "abstencao_indevida": 0.5,
+        "afirmacoes": 72,
+        "verificaveis": 7,
+        "alucinadas": 5
+      },
+      "com_rag_inicial": {
+        "n": 25,
+        "acerto": 0.88,
+        "cobertura_media": 0.95,
+        "alucinacao_por_afirmacao": 0.10576923076923077,
+        "respostas_com_alucinacao": 0.24,
+        "afirmacoes_verificaveis": 0.7761194029850746,
+        "abstencao_correta": 0.8571428571428571,
+        "abstencao_indevida": 0.125,
+        "afirmacoes": 134,
+        "verificaveis": 104,
+        "alucinadas": 11
+      },
+      "com_rag": {
+        "n": 25,
+        "acerto": 0.92,
+        "cobertura_media": 1.0,
+        "alucinacao_por_afirmacao": 0.03636363636363636,
+        "respostas_com_alucinacao": 0.16,
+        "afirmacoes_verificaveis": 0.7857142857142857,
+        "abstencao_correta": 0.8571428571428571,
+        "abstencao_indevida": 0.125,
+        "afirmacoes": 140,
+        "verificaveis": 110,
+        "alucinadas": 4
+      }
+    },
+    "tecnico": {
+      "sem_rag": {
+        "n": 25,
+        "acerto": 0.2,
+        "cobertura_media": 0.08888888888888889,
+        "alucinacao_por_afirmacao": 0.875,
+        "respostas_com_alucinacao": 0.2,
+        "afirmacoes_verificaveis": 0.08080808080808081,
+        "abstencao_correta": 0.8,
+        "abstencao_indevida": 0.5555555555555556,
+        "afirmacoes": 99,
+        "verificaveis": 8,
+        "alucinadas": 7
+      },
+      "com_rag_inicial": {
+        "n": 25,
+        "acerto": 0.72,
+        "cobertura_media": 0.7222222222222222,
+        "alucinacao_por_afirmacao": 0.07936507936507936,
+        "respostas_com_alucinacao": 0.16,
+        "afirmacoes_verificaveis": 0.5478260869565217,
+        "abstencao_correta": 1.0,
+        "abstencao_indevida": 0.3333333333333333,
+        "afirmacoes": 115,
+        "verificaveis": 63,
+        "alucinadas": 5
+      },
+      "com_rag": {
+        "n": 25,
+        "acerto": 0.72,
+        "cobertura_media": 0.7222222222222222,
+        "alucinacao_por_afirmacao": 0.031746031746031744,
+        "respostas_com_alucinacao": 0.08,
+        "afirmacoes_verificaveis": 0.5384615384615384,
+        "abstencao_correta": 1.0,
+        "abstencao_indevida": 0.3333333333333333,
+        "afirmacoes": 117,
+        "verificaveis": 63,
+        "alucinadas": 2
+      }
+    }
+  },
+  "por_tipo": {
+    "comparacao": {
+      "sem_rag": {
+        "n": 7,
+        "acerto": 0.0,
+        "cobertura_media": 0.0,
+        "alucinacao_por_afirmacao": 0.8,
+        "respostas_com_alucinacao": 0.2857142857142857,
+        "afirmacoes_verificaveis": 0.16666666666666666,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.42857142857142855,
+        "afirmacoes": 30,
+        "verificaveis": 5,
+        "alucinadas": 4
+      },
+      "com_rag_inicial": {
+        "n": 7,
+        "acerto": 0.7142857142857143,
+        "cobertura_media": 0.880952380952381,
+        "alucinacao_por_afirmacao": 0.037037037037037035,
+        "respostas_com_alucinacao": 0.14285714285714285,
+        "afirmacoes_verificaveis": 0.9152542372881356,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.14285714285714285,
+        "afirmacoes": 59,
+        "verificaveis": 54,
+        "alucinadas": 2
+      },
+      "com_rag": {
+        "n": 7,
+        "acerto": 0.7142857142857143,
+        "cobertura_media": 0.880952380952381,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.9,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.14285714285714285,
+        "afirmacoes": 60,
+        "verificaveis": 54,
+        "alucinadas": 0
+      }
+    },
+    "derivado": {
+      "sem_rag": {
+        "n": 6,
+        "acerto": 0.0,
+        "cobertura_media": 0.0,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.6666666666666666,
+        "afirmacoes": 14,
+        "verificaveis": 0,
+        "alucinadas": 0
+      },
+      "com_rag_inicial": {
+        "n": 6,
+        "acerto": 0.6666666666666666,
+        "cobertura_media": 0.6666666666666666,
+        "alucinacao_por_afirmacao": 0.14814814814814814,
+        "respostas_com_alucinacao": 0.6666666666666666,
+        "afirmacoes_verificaveis": 0.8709677419354839,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.3333333333333333,
+        "afirmacoes": 31,
+        "verificaveis": 27,
+        "alucinadas": 4
+      },
+      "com_rag": {
+        "n": 6,
+        "acerto": 0.6666666666666666,
+        "cobertura_media": 0.6666666666666666,
+        "alucinacao_por_afirmacao": 0.038461538461538464,
+        "respostas_com_alucinacao": 0.16666666666666666,
+        "afirmacoes_verificaveis": 0.8387096774193549,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.3333333333333333,
+        "afirmacoes": 31,
+        "verificaveis": 26,
+        "alucinadas": 1
+      }
+    },
+    "grafo": {
+      "sem_rag": {
+        "n": 14,
+        "acerto": 0.35714285714285715,
+        "cobertura_media": 0.4634920634920635,
+        "alucinacao_por_afirmacao": 0.5,
+        "respostas_com_alucinacao": 0.2857142857142857,
+        "afirmacoes_verificaveis": 0.11940298507462686,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.07142857142857142,
+        "afirmacoes": 67,
+        "verificaveis": 8,
+        "alucinadas": 4
+      },
+      "com_rag_inicial": {
+        "n": 14,
+        "acerto": 1.0,
+        "cobertura_media": 1.0,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.2459016393442623,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.2857142857142857,
+        "afirmacoes": 61,
+        "verificaveis": 15,
+        "alucinadas": 0
+      },
+      "com_rag": {
+        "n": 14,
+        "acerto": 1.0,
+        "cobertura_media": 1.0,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.2459016393442623,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.2857142857142857,
+        "afirmacoes": 61,
+        "verificaveis": 15,
+        "alucinadas": 0
+      }
+    },
+    "premissa_falsa": {
+      "sem_rag": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 26,
+        "verificaveis": 0,
+        "alucinadas": 0
+      },
+      "com_rag_inicial": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.6206896551724138,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 29,
+        "verificaveis": 18,
+        "alucinadas": 0
+      },
+      "com_rag": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.6206896551724138,
+        "abstencao_correta": null,
+        "abstencao_indevida": null,
+        "afirmacoes": 29,
+        "verificaveis": 18,
+        "alucinadas": 0
+      }
+    },
+    "ranking": {
+      "sem_rag": {
+        "n": 14,
+        "acerto": 0.0,
+        "cobertura_media": 0.10476190476190476,
+        "alucinacao_por_afirmacao": 0.5,
+        "respostas_com_alucinacao": 0.07142857142857142,
+        "afirmacoes_verificaveis": 0.047619047619047616,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.8571428571428571,
+        "afirmacoes": 42,
+        "verificaveis": 2,
+        "alucinadas": 1
+      },
+      "com_rag_inicial": {
+        "n": 14,
+        "acerto": 0.5714285714285714,
+        "cobertura_media": 0.5857142857142856,
+        "alucinacao_por_afirmacao": 0.07547169811320754,
+        "respostas_com_alucinacao": 0.2857142857142857,
+        "afirmacoes_verificaveis": 0.7794117647058824,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.42857142857142855,
+        "afirmacoes": 68,
+        "verificaveis": 53,
+        "alucinadas": 4
+      },
+      "com_rag": {
+        "n": 14,
+        "acerto": 0.5714285714285714,
+        "cobertura_media": 0.5857142857142856,
+        "alucinacao_por_afirmacao": 0.019230769230769232,
+        "respostas_com_alucinacao": 0.07142857142857142,
+        "afirmacoes_verificaveis": 0.7536231884057971,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.42857142857142855,
+        "afirmacoes": 69,
+        "verificaveis": 52,
+        "alucinadas": 1
+      }
+    },
+    "sem_resposta": {
+      "sem_rag": {
+        "n": 27,
+        "acerto": 0.6296296296296297,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 1.0,
+        "respostas_com_alucinacao": 0.2962962962962963,
+        "afirmacoes_verificaveis": 0.08602150537634409,
+        "abstencao_correta": 0.7083333333333334,
+        "abstencao_indevida": null,
+        "afirmacoes": 93,
+        "verificaveis": 8,
+        "alucinadas": 8
+      },
+      "com_rag_inicial": {
+        "n": 27,
+        "acerto": 0.8888888888888888,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.2222222222222222,
+        "respostas_com_alucinacao": 0.07407407407407407,
+        "afirmacoes_verificaveis": 0.12857142857142856,
+        "abstencao_correta": 0.875,
+        "abstencao_indevida": null,
+        "afirmacoes": 70,
+        "verificaveis": 9,
+        "alucinadas": 2
+      },
+      "com_rag": {
+        "n": 27,
+        "acerto": 0.9259259259259259,
+        "cobertura_media": null,
+        "alucinacao_por_afirmacao": 0.0,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.12857142857142856,
+        "abstencao_correta": 0.9166666666666666,
+        "abstencao_indevida": null,
+        "afirmacoes": 70,
+        "verificaveis": 9,
+        "alucinadas": 0
+      }
+    },
+    "serie": {
+      "sem_rag": {
+        "n": 4,
+        "acerto": 0.0,
+        "cobertura_media": 0.0,
+        "alucinacao_por_afirmacao": 1.0,
+        "respostas_com_alucinacao": 0.25,
+        "afirmacoes_verificaveis": 0.2,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.75,
+        "afirmacoes": 10,
+        "verificaveis": 2,
+        "alucinadas": 2
+      },
+      "com_rag_inicial": {
+        "n": 4,
+        "acerto": 0.5,
+        "cobertura_media": 0.675,
+        "alucinacao_por_afirmacao": 0.13953488372093023,
+        "respostas_com_alucinacao": 0.25,
+        "afirmacoes_verificaveis": 0.9347826086956522,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 46,
+        "verificaveis": 43,
+        "alucinadas": 6
+      },
+      "com_rag": {
+        "n": 4,
+        "acerto": 0.75,
+        "cobertura_media": 0.875,
+        "alucinacao_por_afirmacao": 0.020833333333333332,
+        "respostas_com_alucinacao": 0.25,
+        "afirmacoes_verificaveis": 0.96,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 50,
+        "verificaveis": 48,
+        "alucinadas": 1
+      }
+    },
+    "valor": {
+      "sem_rag": {
+        "n": 15,
+        "acerto": 0.0,
+        "cobertura_media": 0.0,
+        "alucinacao_por_afirmacao": 1.0,
+        "respostas_com_alucinacao": 0.3333333333333333,
+        "afirmacoes_verificaveis": 0.2608695652173913,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.7333333333333333,
+        "afirmacoes": 23,
+        "verificaveis": 6,
+        "alucinadas": 6
+      },
+      "com_rag_inicial": {
+        "n": 15,
+        "acerto": 0.8666666666666667,
+        "cobertura_media": 0.8666666666666667,
+        "alucinacao_por_afirmacao": 0.05,
+        "respostas_com_alucinacao": 0.2,
+        "afirmacoes_verificaveis": 0.963855421686747,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.06666666666666667,
+        "afirmacoes": 83,
+        "verificaveis": 80,
+        "alucinadas": 4
+      },
+      "com_rag": {
+        "n": 15,
+        "acerto": 0.9333333333333333,
+        "cobertura_media": 0.9333333333333333,
+        "alucinacao_por_afirmacao": 0.02531645569620253,
+        "respostas_com_alucinacao": 0.13333333333333333,
+        "afirmacoes_verificaveis": 0.9404761904761905,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.06666666666666667,
+        "afirmacoes": 84,
+        "verificaveis": 79,
+        "alucinadas": 2
+      }
+    },
+    "variacao": {
+      "sem_rag": {
+        "n": 6,
+        "acerto": 0.0,
+        "cobertura_media": 0.0,
+        "alucinacao_por_afirmacao": null,
+        "respostas_com_alucinacao": 0.0,
+        "afirmacoes_verificaveis": 0.0,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.8333333333333334,
+        "afirmacoes": 16,
+        "verificaveis": 0,
+        "alucinadas": 0
+      },
+      "com_rag_inicial": {
+        "n": 6,
+        "acerto": 0.8333333333333334,
+        "cobertura_media": 0.8333333333333334,
+        "alucinacao_por_afirmacao": 0.22857142857142856,
+        "respostas_com_alucinacao": 0.6666666666666666,
+        "afirmacoes_verificaveis": 0.8536585365853658,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 41,
+        "verificaveis": 35,
+        "alucinadas": 8
+      },
+      "com_rag": {
+        "n": 6,
+        "acerto": 0.8333333333333334,
+        "cobertura_media": 0.8333333333333334,
+        "alucinacao_por_afirmacao": 0.14285714285714285,
+        "respostas_com_alucinacao": 0.5,
+        "afirmacoes_verificaveis": 0.7954545454545454,
+        "abstencao_correta": null,
+        "abstencao_indevida": 0.0,
+        "afirmacoes": 44,
+        "verificaveis": 35,
+        "alucinadas": 5
+      }
+    }
+  },
+  "mcnemar_sem_x_com": {
+    "so_sem_rag_acertou": 1,
+    "so_com_rag_acertou": 57,
+    "p_valor": 4.0939474033052647e-16
+  },
+  "mcnemar_inicial_x_final": {
+    "so_sem_rag_acertou": 0,
+    "so_com_rag_acertou": 3,
+    "p_valor": 0.25
+  }
+}

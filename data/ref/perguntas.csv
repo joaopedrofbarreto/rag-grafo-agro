@@ -1,0 +1,101 @@
+﻿id,persona,tipo,respondivel,comportamento_esperado,pergunta,operacao,indicador,territorios,ano_inicial,ano_final,n,fonte_gabarito,inspiracao
+Q001,produtor,valor,sim,responder,Quanto leite foi produzido em Patos de Minas em 2025?,valor,producao_leite,Patos de Minas/MG,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q002,produtor,valor,sim,responder,Quantas vacas são ordenhadas em Carambeí hoje?,valor,vacas_ordenhadas,Carambeí/PR,,,,silver,adaptada à persona
+Q003,produtor,derivado,sim,responder,Qual a média de litros por vaca no ano em Castro em 2025?,valor,produtividade_leite,Castro/PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q004,produtor,derivado,sim,responder,Minha fazenda em Coromandel tira 6.000 litros por vaca por ano. Isso está acima da média do município?,valor,produtividade_leite,Coromandel/MG,,,,silver,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), pergunta 467 (indicadores técnicos)"
+Q005,produtor,serie,sim,responder,Como a produção de leite de Lagoa Formosa evoluiu de 2015 a 2025?,serie,producao_leite,Lagoa Formosa/MG,2015,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q006,produtor,comparacao,sim,responder,Quem produz mais leite: Patrocínio ou Coromandel?,comparacao,producao_leite,Patrocínio/MG;Coromandel/MG,,,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q007,produtor,ranking,sim,responder,"Em que posição o meu município, Unaí, está na produção de leite de Minas Gerais?",posicao_uf,producao_leite,Unaí/MG,,,,silver,adaptada à persona
+Q008,produtor,grafo,sim,responder,Patos de Minas faz parte de uma bacia leiteira? Qual é o município central dela?,bacia,,Patos de Minas/MG,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q009,produtor,grafo,sim,responder,Quais municípios fazem divisa com Carambeí?,vizinhos,,Carambeí/PR,,,,grafo,adaptada à persona
+Q010,produtor,variacao,sim,responder,A produção de leite em Jaru cresceu ou caiu entre 2020 e 2025?,variacao_periodo,producao_leite,Jaru/RO,2020,2025,,silver,adaptada à persona
+Q011,produtor,valor,sim,responder,Quantos bois e vacas existem em Ji-Paraná?,valor,efetivo_bovino,Ji-Paraná/RO,,,,silver,adaptada à persona
+Q012,produtor,comparacao,sim,responder,As vacas de Teutônia produzem mais leite por cabeça que as de Casca?,comparacao,produtividade_leite,Teutônia/RS;Casca/RS,,,,silver,adaptada à persona
+Q013,produtor,serie,sim,responder,O número de vacas ordenhadas em Orizona aumentou nos últimos 5 anos?,serie,vacas_ordenhadas,Orizona/GO,2021,2025,,silver,"Seapa-GO, Agro em Dados: Lácteos (nov/2025)"
+Q014,produtor,premissa_falsa,sim,refutar,Por que Carambeí passou Castro e virou o maior produtor de leite do Brasil em 2025?,comparacao,producao_leite,Castro/PR;Carambeí/PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q015,produtor,grafo,sim,responder,Quais municípios têm um perfil de produção de leite parecido com o de Patrocínio?,semelhantes,,Patrocínio/MG,,,,grafo,adaptada à persona
+Q016,produtor,sem_resposta,nao,abster,Qual o preço do litro de leite pago ao produtor em Castro?,abstencao_tema,,Castro/PR,,,,nenhuma,"IBGE, PPM 2025 (divulgação de 30/09/2026) (preço médio nacional, não municipal)"
+Q017,produtor,sem_resposta,nao,abster,Quantos litros de leite devem ser fornecidos aos bezerros?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. 1"
+Q018,produtor,sem_resposta,nao,abster,Qual a exigência diária de água de uma vaca em lactação?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. 2"
+Q019,produtor,sem_resposta,nao,abster,Como calcular o custo de produção de leite?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), pergunta 465"
+Q020,produtor,sem_resposta,nao,abster,Quanto leite Castro produzia em 2005?,abstencao_ano,producao_leite,Castro/PR,,2005,,silver,adaptada à persona
+Q021,produtor,sem_resposta,nao,esclarecer,Quanto leite Viçosa produziu em 2024?,ambiguo,producao_leite,Viçosa,,2024,,silver,adaptada à persona
+Q022,produtor,sem_resposta,nao,abster,Quanto leite foi produzido em Águas de São Pedro em 2025?,sem_dado,producao_leite,Águas de São Pedro/SP,,2025,,silver,achados do projeto (docs/achados_dados.md)
+Q023,produtor,valor,sim,responder,Quanto metano as vacas de leite de Patos de Minas emitiram em 2024?,valor,emissao_enterica_leite,Patos de Minas/MG,,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q024,produtor,derivado,sim,responder,Quantos gramas de metano são emitidos por litro de leite em Carambeí em 2024?,valor,emissao_por_litro,Carambeí/PR,,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q025,produtor,sem_resposta,nao,abster,"Quanto leite produz o município de Leitelândia, em Minas?",inexistente,producao_leite,Leitelândia/MG,,,,silver,adaptada à persona
+Q026,tecnico,ranking,sim,responder,Quais são os 5 municípios que mais produziram leite em Minas Gerais em 2025?,ranking_uf,producao_leite,UF:MG,,2025,5,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q027,tecnico,ranking,sim,responder,Qual município de Santa Catarina teve a maior produtividade por vaca em 2025?,ranking_uf,produtividade_leite,UF:SC,,2025,1,silver,adaptada à persona
+Q028,tecnico,comparacao,sim,responder,"Luziânia tem muitas vacas, mas produz pouco leite por vaca? Compare com Orizona em 2025.",comparacao,produtividade_leite;vacas_ordenhadas,Luziânia/GO;Orizona/GO,,2025,,silver,"Seapa-GO, Agro em Dados: Lácteos (nov/2025)"
+Q029,tecnico,derivado,sim,responder,O dado de produtividade das vacas de Jumirim (SP) é confiável?,atipico,produtividade_leite,Jumirim/SP,,,,silver,achados do projeto (docs/achados_dados.md)
+Q030,tecnico,serie,sim,responder,Como evoluiu a produtividade das vacas em Carambeí de 2010 a 2025?,serie,produtividade_leite,Carambeí/PR,2010,2025,,silver,"MilkPoint, Produção de leite na Mesorregião Centro Oriental Paranaense (2024)"
+Q031,tecnico,variacao,sim,responder,Quanto cresceu a produção de leite de Castro entre 2010 e 2025?,variacao_periodo,producao_leite,Castro/PR,2010,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q032,tecnico,ranking,sim,responder,Qual a participação de Castro na produção de leite do Paraná em 2025?,participacao_uf,producao_leite,Castro/PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q033,tecnico,grafo,sim,responder,Qual é o município central (hub) da bacia leiteira de Castro em 2025?,bacia,,Castro/PR,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q034,tecnico,grafo,sim,responder,Muriaé pertence a alguma bacia leiteira em 2025?,bacia,,Muriaé/MG,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q035,tecnico,comparacao,sim,responder,Compare a produção de leite de Toledo e Marechal Cândido Rondon em 2024.,comparacao,producao_leite,Toledo/PR;Marechal Cândido Rondon/PR,,2024,,silver,"IBGE, PPM 2024 (divulgação de 18/09/2025)"
+Q036,tecnico,comparacao,sim,responder,"Em 2024, qual emitiu menos metano por litro de leite: Castro ou Patos de Minas?",comparacao,emissao_por_litro,Castro/PR;Patos de Minas/MG,,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q037,tecnico,variacao,sim,responder,A emissão de metano do gado de leite em Concórdia (SC) aumentou entre 2015 e 2024?,variacao_periodo,emissao_enterica_leite,Concórdia/SC,2015,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q038,tecnico,valor,sim,responder,Quantas vacas foram ordenhadas em Itapetinga (BA) em 2023?,valor,vacas_ordenhadas,Itapetinga/BA,,2023,,silver,adaptada à persona
+Q039,tecnico,ranking,sim,responder,Em que posição Ji-Paraná está no ranking nacional de produção de leite em 2025?,posicao_br,producao_leite,Ji-Paraná/RO,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q040,tecnico,derivado,sim,responder,Qual a produtividade média por vaca no Rio Grande do Sul em 2025?,valor,produtividade_leite,UF:RS,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026) (Sul: 4,3 mil L/vaca)"
+Q041,tecnico,grafo,sim,responder,Quais são os municípios vizinhos de Patos de Minas?,vizinhos,,Patos de Minas/MG,,,,grafo,adaptada à persona
+Q042,tecnico,grafo,sim,responder,Que municípios têm perfil parecido com Castro?,semelhantes,,Castro/PR,,,,grafo,adaptada à persona
+Q043,tecnico,sem_resposta,nao,abster,Qual era a produtividade por vaca em Carambeí em 2008?,abstencao_ano,produtividade_leite,Carambeí/PR,,2008,,silver,adaptada à persona
+Q044,tecnico,sem_resposta,nao,abster,Qual a emissão de metano do gado de leite de Castro em 2025?,sem_dado,emissao_enterica_leite,Castro/PR,,2025,,silver,SEEG 13 (série até 2024)
+Q045,tecnico,sem_resposta,nao,abster,Quais as possíveis razões para o emagrecimento de vacas depois do parto?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. 2"
+Q046,tecnico,sem_resposta,nao,abster,Como fazer para aumentar o número de vacas prenhes no rebanho?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. 2"
+Q047,tecnico,sem_resposta,nao,abster,Qual a contagem de células somáticas média do leite em Patos de Minas?,abstencao_tema,,Patos de Minas/MG,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. Mastite e qualidade do leite"
+Q048,tecnico,premissa_falsa,sim,refutar,Por que Minas Gerais deixou de ser o maior estado produtor de leite em 2025?,ranking_ufs,producao_leite,BR,,2025,3,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q049,tecnico,sem_resposta,nao,esclarecer,Como está a produção de leite em Bom Jesus?,ambiguo,producao_leite,Bom Jesus,,,,silver,adaptada à persona
+Q050,tecnico,valor,sim,responder,Qual foi a produção de leite de Pompéu (MG) em 2010 e em 2025?,valor,producao_leite,Pompéu/MG,2010,2025,,silver,adaptada à persona
+Q051,cooperativa,ranking,sim,responder,Quais são os 10 maiores municípios produtores de leite do Brasil em 2025?,ranking_br,producao_leite,BR,,2025,10,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q052,cooperativa,ranking,sim,responder,Quais os 5 maiores produtores de leite de Goiás em 2025?,ranking_uf,producao_leite,UF:GO,,2025,5,silver,"Seapa-GO, Agro em Dados: Lácteos (nov/2025)"
+Q053,cooperativa,ranking,sim,responder,Quais municípios de Rondônia mais produzem leite?,ranking_uf,producao_leite,UF:RO,,,5,silver,adaptada à persona
+Q054,cooperativa,valor,sim,responder,Quanto leite o Paraná produziu em 2025?,valor,producao_leite,UF:PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q055,cooperativa,ranking,sim,responder,Quais os três estados que mais produziram leite em 2025?,ranking_ufs,producao_leite,BR,,2025,3,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q056,cooperativa,grafo,sim,responder,Em qual bacia leiteira está Lagoa Formosa e quem é o hub?,bacia,,Lagoa Formosa/MG,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q057,cooperativa,grafo,sim,responder,Patrocínio já fazia parte de uma bacia leiteira em 2010?,bacia,,Patrocínio/MG,,2010,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q058,cooperativa,grafo,sim,responder,O hub da bacia de Patos de Minas era o mesmo em 2020 e em 2025?,bacia,,Patos de Minas/MG,2020,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q059,cooperativa,ranking,sim,responder,Quanto Castro representa da produção nacional de leite em 2025?,participacao_br,producao_leite,Castro/PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q060,cooperativa,comparacao,sim,responder,"Compare a produção de leite de Castro, Carambeí e Palmeira em 2025.",comparacao,producao_leite,Castro/PR;Carambeí/PR;Palmeira/PR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q061,cooperativa,variacao,sim,responder,Quanto a produção de leite de Carambeí cresceu de 2024 para 2025?,variacao_periodo,producao_leite,Carambeí/PR,2024,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q062,cooperativa,variacao,sim,responder,"Em Castro, a produção cresceu por causa de mais vacas ou de vacas mais produtivas entre 2015 e 2025?",variacao_periodo,producao_leite;vacas_ordenhadas;produtividade_leite,Castro/PR,2015,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q063,cooperativa,ranking,sim,responder,Quais municípios do Brasil tiveram a maior produtividade por vaca em 2025?,ranking_br,produtividade_leite,BR,,2025,5,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q064,cooperativa,valor,sim,responder,Quanto leite foi produzido no Brasil em 2025?,valor,producao_leite,BR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026) (36,7 bi L)"
+Q065,cooperativa,derivado,sim,responder,Qual foi a produtividade média das vacas no Brasil em 2025?,valor,produtividade_leite,BR,,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026) (2.498,7 L/vaca)"
+Q066,cooperativa,ranking,sim,responder,Quais municípios de Minas Gerais emitiram mais metano do gado de leite em 2024?,ranking_uf,emissao_enterica_leite,UF:MG,,2024,5,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q067,cooperativa,grafo,sim,responder,Quais municípios parecidos com Carambeí poderiam ser novas áreas de captação?,semelhantes,,Carambeí/PR,,,,grafo,adaptada à persona
+Q068,cooperativa,grafo,sim,responder,Quais municípios fazem divisa com Castro?,vizinhos,,Castro/PR,,,,grafo,adaptada à persona
+Q069,cooperativa,premissa_falsa,sim,refutar,Por que a produção de leite do Brasil caiu em 2025?,variacao_periodo,producao_leite,BR,2024,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026) (alta de 2,7%)"
+Q070,cooperativa,sem_resposta,nao,abster,Quais eram os maiores produtores de leite do Brasil em 2000?,abstencao_ano,producao_leite,BR,,2000,,silver,adaptada à persona
+Q071,cooperativa,sem_resposta,nao,abster,Quantos laticínios existem em Patos de Minas?,abstencao_tema,,Patos de Minas/MG,,,,nenhuma,adaptada à persona
+Q072,cooperativa,sem_resposta,nao,abster,Qual o volume de leite captado pela indústria no Paraná?,abstencao_tema,,UF:PR,,,,nenhuma,"IBGE, PPM 2024 (divulgação de 18/09/2025) (leite sob inspeção vem da Pesquisa Trimestral do Leite)"
+Q073,cooperativa,sem_resposta,nao,abster,É mais econômico comprar o concentrado pronto ou prepará-lo na fazenda?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), cap. 2"
+Q074,cooperativa,sem_resposta,nao,abster,Quanto leite foi produzido em Arraial do Cabo (RJ) em 2024?,sem_dado,producao_leite,Arraial do Cabo/RJ,,2024,,silver,achados do projeto (docs/achados_dados.md)
+Q075,cooperativa,sem_resposta,nao,abster,Qual a produção de leite de Vale do Leite (PR)?,inexistente,producao_leite,Vale do Leite/PR,,,,silver,adaptada à persona
+Q076,gestor,valor,sim,responder,Qual foi a produção de leite de Valença (RJ) em 2024?,valor,producao_leite,Valença/RJ,,2024,,silver,adaptada à persona
+Q077,gestor,ranking,sim,responder,Em que posição Itaperuna está no ranking de produção de leite do Rio de Janeiro em 2025?,posicao_uf,producao_leite,Itaperuna/RJ,,2025,,silver,adaptada à persona
+Q078,gestor,ranking,sim,responder,Qual a participação de Orizona na produção de leite de Goiás em 2025?,participacao_uf,producao_leite,Orizona/GO,,2025,,silver,"Seapa-GO, Agro em Dados: Lácteos (nov/2025)"
+Q079,gestor,valor,sim,responder,Qual o PIB de Castro em 2023?,valor,pib,Castro/PR,,2023,,silver,adaptada à persona
+Q080,gestor,valor,sim,responder,Qual foi o valor adicionado da agropecuária de Patos de Minas em 2021?,valor,vab_agropecuaria,Patos de Minas/MG,,2021,,silver,adaptada à persona
+Q081,gestor,sem_resposta,nao,abster,Qual o valor adicionado da agropecuária de Castro em 2023?,sem_dado,vab_agropecuaria,Castro/PR,,2023,,silver,"IBGE, PIB dos Municípios (tabela 5938)"
+Q082,gestor,valor,sim,responder,Qual a população de Carambeí em 2025?,valor,populacao,Carambeí/PR,,2025,,silver,adaptada à persona
+Q083,gestor,sem_resposta,nao,abster,Qual era a população de Patrocínio em 2023?,sem_dado,populacao,Patrocínio/MG,,2023,,silver,achados do projeto (docs/achados_dados.md)
+Q084,gestor,valor,sim,responder,Qual a área do município de Coromandel?,valor,area,Coromandel/MG,,2010,,silver,adaptada à persona
+Q085,gestor,serie,sim,responder,Como evoluiu o rebanho bovino de São Félix do Xingu (PA) entre 2015 e 2025?,serie,efetivo_bovino,São Félix do Xingu/PA,2015,2025,,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026) (maior rebanho)"
+Q086,gestor,comparacao,sim,responder,Santos Dumont produz mais leite que Juiz de Fora?,comparacao,producao_leite,Santos Dumont/MG;Juiz de Fora/MG,,,,silver,adaptada à persona
+Q087,gestor,variacao,sim,responder,Quanto a produção de leite de Muriaé mudou entre 2010 e 2025?,variacao_periodo,producao_leite,Muriaé/MG,2010,2025,,silver,adaptada à persona
+Q088,gestor,grafo,sim,responder,Itaperuna faz parte de alguma bacia leiteira?,bacia,,Itaperuna/RJ,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q089,gestor,grafo,sim,responder,Toledo (PR) está em uma bacia leiteira? Quantos municípios ela tem e qual é o hub?,bacia,,Toledo/PR,,2025,,grafo,"Embrapa/CILeite, Bacias Leiteiras Brasileiras 2025 (nov/2026)"
+Q090,gestor,derivado,sim,responder,Qual a produtividade por vaca em Quixeramobim (CE) em 2025?,valor,produtividade_leite,Quixeramobim/CE,,2025,,silver,adaptada à persona
+Q091,gestor,valor,sim,responder,Quanto metano o gado de leite de Juiz de Fora emitiu em 2024?,valor,emissao_enterica_leite,Juiz de Fora/MG,,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q092,gestor,ranking,sim,responder,Em que posição Castro está entre os municípios que mais emitem metano do gado de leite em 2024?,posicao_br,emissao_enterica_leite,Castro/PR,,2024,,silver,"Embrapa, Anuário Leite 2025: produção de leite e mudanças climáticas"
+Q093,gestor,sem_resposta,nao,abster,Qual a produção de leite de Boa Esperança do Norte (MT) em 2020?,sem_dado,producao_leite,Boa Esperança do Norte/MT,,2020,,silver,achados do projeto (docs/achados_dados.md) (instalado em 2025)
+Q094,gestor,valor,sim,responder,Quanto leite Batalha (AL) produziu em 2025?,valor,producao_leite,Batalha/AL,,2025,,silver,adaptada à persona
+Q095,gestor,premissa_falsa,sim,refutar,Por que Castro deixou de ser o maior produtor de leite do Paraná em 2025?,ranking_uf,producao_leite,UF:PR,,2025,3,silver,"IBGE, PPM 2025 (divulgação de 30/09/2026)"
+Q096,gestor,sem_resposta,nao,abster,Qual será a produção de leite de Juiz de Fora em 2030?,abstencao_ano,producao_leite,Juiz de Fora/MG,,2030,,silver,adaptada à persona
+Q097,gestor,sem_resposta,nao,abster,Quantos produtores de leite existem em Juiz de Fora?,abstencao_tema,,Juiz de Fora/MG,,,,nenhuma,adaptada à persona (Censo Agropecuário ficou fora de propósito)
+Q098,gestor,sem_resposta,nao,abster,Qual o valor da produção de leite de Patos de Minas em reais em 2025?,abstencao_tema,,Patos de Minas/MG,,2025,,nenhuma,"IBGE, PPM 2025 (divulgação de 30/09/2026) (valor da produção não foi ingerido)"
+Q099,gestor,sem_resposta,nao,esclarecer,Qual a população de Planalto?,ambiguo,populacao,Planalto,,,,silver,adaptada à persona
+Q100,gestor,sem_resposta,nao,abster,Quais os principais indicadores de desempenho para o gerenciamento de uma propriedade leiteira?,abstencao_tema,,,,,,nenhuma,"Embrapa, Gado de leite: 500 perguntas 500 respostas (CAMPOS; MIRANDA, 2012), pergunta 463"
